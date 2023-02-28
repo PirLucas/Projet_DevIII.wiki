@@ -17,7 +17,7 @@ Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexol
 
 ## Technologies choisies
 
-* Backend : NodeJs/mariaDB (choix non définitif)
+* Backend : NodeJs et mariaDB
 * Frontend : réact ou vue (choix non définitif)
 * ... 
 

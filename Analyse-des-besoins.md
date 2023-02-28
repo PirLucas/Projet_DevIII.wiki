@@ -17,6 +17,7 @@ Le site web lui permettra de centraliser ses prises de rendez-vous, présentatio
 # Contacts avec le client
 
 1. Organisation des interactions
+Discord
 
 2. Compte-rendu des contacts avec le client
 
@@ -25,7 +26,7 @@ Le site web lui permettra de centraliser ses prises de rendez-vous, présentatio
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+|         20/02    |      meeting avec la cliente afin qu'elle nous détaille ses besoins et pour que le groupe aie un meilleur compréhension du contexte métier.                   |                    |
 |              |                       |                    |
 |              |                       |                    |
 

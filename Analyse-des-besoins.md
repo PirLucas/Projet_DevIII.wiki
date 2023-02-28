@@ -26,7 +26,7 @@ Discord
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|         20/02    |      meeting avec la cliente afin qu'elle nous détaille ses besoins et pour que le groupe aie un meilleur compréhension du contexte métier.                   |                    |
+|         20/02    |      meeting avec la cliente afin qu'elle nous détaille ses besoins et pour que le groupe aie une meilleur compréhension du contexte métier.                   |                    |
 |              |                       |                    |
 |              |                       |                    |
 

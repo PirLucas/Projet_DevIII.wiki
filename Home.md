@@ -2,7 +2,7 @@
 
 ## Membres du groupe
 
-      Nom       | Pseudo Github | US décrite | US implémentée 
+Nom       | Pseudo Github | US décrite | US implémentée 
 --------------- | ------------- | ---------- | -------------- 
 Pironet Lucas   | PirLucas      | [Lien US]  | [Lien US] 
 [Iglesias Carlos]| [iglesias1602]  | [Lien US]  | [Lien US] 

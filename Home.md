@@ -36,7 +36,7 @@ Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexol
 
 # Organisation du groupe
 
-20/02: Organisation d'un meeting avec la cliente afin qu'elle nous détaille ses besoins et pour que le groupe aie un meilleur compréhension du contexte métier.
+
 
 La communication se fait essentiellement via un groupe discord et en présentiel à l'open lab.
 [Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]

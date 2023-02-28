@@ -12,12 +12,13 @@ Pironet Lucas | PirLucas | [Lien US] | [Lien US]
 
 ## Description du projet
 
+Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexologie plantaire à domicile. Elle aurait besoin d'un site pour permettre à sa clientèle de prendre rendez-vous et consulter les différents services qu'elle propose. La cliente souhaite un site simple d'utilisation pour le plus grand nombre et souhaite pouvoir administrer le site et ses différentes pages.
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : NodeJs/mariaDB (choix non définitif)
+* Frontend : réact ou vue (choix non définitif)
 * ... 
 
 ## Site du projet
@@ -35,6 +36,9 @@ Pironet Lucas | PirLucas | [Lien US] | [Lien US]
 
 # Organisation du groupe
 
+20/02: Organisation d'un meeting avec la cliente afin qu'elle nous détaille ses besoins et pour que le groupe aie un meilleur compréhension du contexte métier.
+
+La communication se fait essentiellement via un groupe discord et en présentiel à l'open lab.
 [Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
 
 

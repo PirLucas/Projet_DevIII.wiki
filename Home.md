@@ -1,30 +1,34 @@
-# Dev Web - Groupe 2 - Projet Feet Dream
+# Dev Web - Groupe D02 - Projet Feet Dreams
+
 
 ## Membres du groupe
 
 Nom       | Pseudo Github | US décrite | US implémentée 
 --------------- | ------------- | ---------- | -------------- 
-Pironet Lucas   | PirLucas      | [[Lien US]](https://github.com/PirLucas/Projet_DevIII/wiki/Analyse-des-besoins#us1)  | [Lien US] 
-Iglesias Carlos| iglesias1602  | [Lien US]  | [Lien US] 
-Saucez Désiré    | Desirtouan      | [Lien US]  | [Lien US] 
-Antoine Moens Pennewaert    | Fire-Aspect | [Lien US]  | [Lien US] 
+Pironet Lucas   | PirLucas      | [US#01](https://github.com/PirLucas/Projet_DevIII/wiki/Backlog#us1)  | [Lien US] 
+Iglesias Carlos | iglesias1602  | [Lien US]  | [Lien US] 
+Saucez Désiré   | Desirtouan    | [Lien US]  | [Lien US] 
+Moens Pennewaert Antoine   | Fire-Aspect | [Lien US]  | [Lien US] 
 
 
 ## Description du projet
 
-Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexologie plantaire à domicile. Elle aurait besoin d'un site pour permettre à sa clientèle de prendre rendez-vous et consulter les différents services qu'elle propose. La cliente souhaite un site simple d'utilisation pour le plus grand nombre et souhaite pouvoir administrer le site et ses différentes pages.
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Notre cliente est _**Anne-Isabelle Pennewaert**_, qui se trouve être la maman d'Antoine. Elle propose un service de réflexologie plantaire à domicile et se rend également de temps en temps chez ses clients. 
+
+Elle aurait besoin d'un site pour permettre la mise en avant de son activité, la description du service proposé à sa clientèle et la possibilité pour cette dernière de prendre rendez-vous. 
+
+La cliente souhaite un site simple d'utilisation pour le plus grand nombre et souhaite pouvoir avoir un accès de gestion au site afin de gérer son emploi du temps, ses fiches clients et de pouvoir actualiser/ajouter du contenu informatif sur ses services.
+
 
 ## Technologies choisies
 
 * Backend : NodeJs et mariaDB
-* Frontend : réact ou vue (choix non définitif)
-* ... 
+* Frontend : React ou Vue (choix non définitif, bien que React semble être le choix vers lequel nous souhaitons nous diriger)
+
 
 ## Site du projet
 
 [Accès au site du projet](https://url_to_fill)
-
 
 
 ## Liens vers les outils
@@ -34,6 +38,3 @@ Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexol
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
-
-

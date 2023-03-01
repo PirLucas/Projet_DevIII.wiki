@@ -50,6 +50,8 @@ La communication se fait essentiellement via un groupe discord et en présentiel
 
 ## Gestionnaire de tâches
 
+Afin d'éviter de trop s'éparpiller dans des interfaces, structures et langages différents, nous utiliserons guithub projets comme gestionnaire de taches
+
 [Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
 
 ## Autres outils

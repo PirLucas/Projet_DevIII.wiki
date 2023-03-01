@@ -2,10 +2,7 @@
 
 1. Présentation du client 
 
-Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexologie plantaire à domicile.
-
-[notamment son domaine d'activité, son entreprise, etc... ]
-
+Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexologie plantaire à domicile à coté de son travail principale dans les insurances.
 
 
 # Contacts avec le client

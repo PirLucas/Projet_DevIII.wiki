@@ -49,11 +49,16 @@ Un menu de prise de rendez-vous doit permettre de choisir une date de rendez-vou
 choix de date via calendrier
 ### critères de validation
 -il y a un menu de choix de date
+
 -il y a un moyen de voir les dates disponibles
+
 ### taches techniques
 -créer une page dédiée aux prises de rdv
+
 -lier le calendrier à (la base de donnée?) contenant les dates disponibles
+
 -creer un menu pour permettre à l’utilisateur de choisir la date
+
 -lier le choix de la date à la base de donnée
 ### temps estimé : entre 2 et 4 heures
 

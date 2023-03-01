@@ -48,6 +48,8 @@ Discord
 
 2. Design 
 
+https://nanoufeetdreams.wixsite.com/my-site-1
+
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
 

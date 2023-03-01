@@ -41,6 +41,7 @@ Discord
 # [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
 
 ## US1:
+
 	### titre
 		En tant qu'utilisateur du site, je souhaite pouvoir choisir une date de rendez-vous afin de planifier la séance
 	### description

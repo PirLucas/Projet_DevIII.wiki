@@ -1,18 +1,3 @@
-# USx: (template)
-## titre
-En tant que ..., je souhaite ... afin de ...
-## description
-[explication en plus clair de ce que c'est]
-## maquette
-[image ou description permettant de bien visualiser ce qu'on veut
-## critères de validation
--[ce qu'il doit impérativement y avoir
-
-## taches techniques
--[ce qu'on doit mettre en place pour accomplir l'US]
-## temps estimé :
-
-
 # US1:
 ## auteur
 - Lucas Pironnet

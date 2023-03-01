@@ -41,22 +41,21 @@ Discord
 # [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
 
 ## US1:
-
-	### titre
-		En tant qu'utilisateur du site, je souhaite pouvoir choisir une date de rendez-vous afin de planifier la séance
-	### description
-		Un menu de prise de rendez-vous doit permettre de choisir une date de rendez-vous
-	### maquette
-		choix de date via calendrier
-	### critères de validation
-		-il y a un menu de choix de date
-		-il y a un moyen de voir les dates disponibles
-	### taches techniques
-		-créer une page dédiée aux prises de rdv
-		-lier le calendrier à (la base de donnée?) contenant les dates disponibles
-		-creer un menu pour permettre à l’utilisateur de choisir la date
-		-lier le choix de la date à la base de donnée
-	### temps estimé : entre 2 et 4 heures
+### titre
+En tant qu'utilisateur du site, je souhaite pouvoir choisir une date de rendez-vous afin de planifier la séance
+### description
+Un menu de prise de rendez-vous doit permettre de choisir une date de rendez-vous
+### maquette
+choix de date via calendrier
+### critères de validation
+-il y a un menu de choix de date
+-il y a un moyen de voir les dates disponibles
+### taches techniques
+-créer une page dédiée aux prises de rdv
+-lier le calendrier à (la base de donnée?) contenant les dates disponibles
+-creer un menu pour permettre à l’utilisateur de choisir la date
+-lier le choix de la date à la base de donnée
+### temps estimé : entre 2 et 4 heures
 
 
 # Conception de l'UI

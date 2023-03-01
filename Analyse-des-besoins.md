@@ -22,6 +22,7 @@ Le site web lui permettra de centraliser ses prises de rendez-vous, présentatio
 # Contacts avec le client
 
 1. Organisation des interactions
+
 Discord
 
 2. Compte-rendu des contacts avec le client

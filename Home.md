@@ -30,7 +30,7 @@ Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexol
 ## Liens vers les outils
 
 * [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de temps](https://app.clockify.me/projects/63ff74488eb7f2170ff2a26c/edit#tasks)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 

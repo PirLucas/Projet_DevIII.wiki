@@ -74,63 +74,46 @@ https://nanoufeetdreams.wixsite.com/my-site-1
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/PirLucas/Projet_DevIII/wiki/Backlog)
 
-## USx: (template)
-### titre
-En tant que ..., je souhaite ... afin de ...
-### description
-[explication en plus clair de ce que c'est]
-### maquette
-[image ou description permettant de bien visualiser ce qu'on veut
-### critères de validation
--[ce qu'il doit impérativement y avoir
+## Liste des utilisateurs
 
-### taches techniques
--[ce qu'on doit mettre en place pour accomplir l'US]
-### temps estimé :
+_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
+]_
+* Administrateur : [Explication du métier]
 
+* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-## US1:
-### auteur
-- Lucas Pironnet
-### titre
-En tant qu'utilisateur du site, je souhaite pouvoir choisir une date de rendez-vous afin de planifier la séance
-### description
-Un menu de prise de rendez-vous doit permettre de choisir une date de rendez-vous
-### maquette
-choix de date via calendrier
-### critères de validation
--il y a un menu de choix de date
+* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
--il y a un moyen de voir les dates disponibles
+## User Stories
 
-### taches techniques
--créer une page dédiée aux prises de rdv
+_[Toutes les User Stories utiles pour réaliser l'application._
+_Elles doivent être nommées comme demandées et TRIEES PAR ORDRE DE PRIORITE, chacune avec un code/numéro unique._
+_Les plus prioritaire doivent être bien décrites comme demandée._
+_ATTENTION : si vous désirez décrire, voire même encoder les user story ailleurs dans un outil par exemple, il faut **mettre ici le lien** pour y accéder.]_
 
--lier le calendrier à (la base de donnée?) contenant les dates disponibles
+_[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
--creer un menu pour permettre à l’utilisateur de choisir la date
+1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
+2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
+3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
+4. ... 
 
--lier le choix de la date à la base de donnée
-### temps estimé : entre 2 et 4 heures
-
-
-## US2:
-### auteur
-- Antoine Moens Pennewaert
-### titre
-En tant que ..., je souhaite ... afin de ...
-### description
-[explication en plus clair de ce que c'est]
-### maquette
-[image ou description permettant de bien visualiser ce qu'on veut
-### critères de validation
--[ce qu'il doit impérativement y avoir
-
-### taches techniques
--[ce qu'on doit mettre en place pour accomplir l'US]
-### temps estimé :
+[Pour rappel :
+ 
+- La page "Analyse des besoins" du wiki reprend la liste des User Stories, sous forme "en tant que …, je souhaite… afin de…
+- Chaque titre d'US est associée à un lien vers sa description complète (sur le wiki ou le gestionnaire de tâches)
+- Le nom de l'auteur de l'US est clairement indiqué dans le backlog
+- Les US sont estimées en terme de valeur pour le client.
+- Les US sont numérotées et prioritisées dans le backlog. Il faut pouvoir voir toutes les US dans une liste ordonnées.
+- Les US contienne un titre de forme : "en tant que …"
+- Un nombre significatif d'US parmi les plus prioritaires possèdent une description complète.
+- Une US analysée comporte : un nom correct, une description textuelle claire et complète accompagnée de maquettes, les critères d'acceptation ( ainsi - qu'une découpe en tâche technique avant de l'implémenter).
+- L'apparence de l'interface utilisateur de la US est précisée : emplacement/navigation, layout, maquettes, …
+- Les dépendances techniques de la US sont précisées : prérequis, endpoints API, tables de la DB, librairies utilisées, …
+- Les US sont estimées en terme de complexité (par exemple, durée estimée en heure)
+- Les US sont bien découpées. (Une US devrait porter sur un ajout fonctionnel utile au client. Idéalement une US devrait pouvoir être implémentée en une journée.) ]
 
 
 

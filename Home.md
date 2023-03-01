@@ -4,7 +4,7 @@
 
 Nom       | Pseudo Github | US décrite | US implémentée 
 --------------- | ------------- | ---------- | -------------- 
-Pironet Lucas   | PirLucas      | [Lien US]  | [Lien US] 
+Pironet Lucas   | PirLucas      | [[Lien US]](https://github.com/PirLucas/Projet_DevIII/wiki/Analyse-des-besoins#us1)  | [Lien US] 
 [Iglesias Carlos]| [iglesias1602]  | [Lien US]  | [Lien US] 
 Saucez Désiré    | Desirtouan      | [Lien US]  | [Lien US] 
 [nom étud 4]    | [pseudo]      | [Lien US]  | [Lien US] 

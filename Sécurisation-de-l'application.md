@@ -1,43 +1,20 @@
-# Analyse de la sécurité
 
-## Biens à protéger
+# Frontend 
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+**[Technologie(s) choisie(s)]**
 
-## Risques
+1. Justification du choix du framework JS
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-Classez ces menaces en fonction du risque.]
+3. Organisation du code
 
-## Contre-mesures
+[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+4. Apparence
 
-## Suivi de la sécurisation
+[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+5.  Fonctionnement
 
-# Validation de la sécurité
-
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
-
-# Cadre légal
-
-## Contraintes légales
-
-[Présentation des contraintes légales s'appliquant à votre application]
-
-## Mise en oeuvre de ces contraintes
-
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
-
-# Bilan
-
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]

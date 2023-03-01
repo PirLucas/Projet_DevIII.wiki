@@ -31,29 +31,9 @@ Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexol
 
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://app.clockify.me/projects/63ff74488eb7f2170ff2a26c/edit#tasks)
+* [Fichier de suivi](https://url_to_fill)
+* [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
-# Organisation du groupe
 
-
-
-La communication se fait essentiellement via un groupe discord et en présentiel à l'open lab.
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
-
-
-# Outils utilisés
-
-## Git 
-
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
-
-## Gestionnaire de tâches
-
-Afin d'éviter de trop s'éparpiller dans des interfaces, structures et langages différents, nous utiliserons guithub projets comme gestionnaire de taches
-
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
-
-## Autres outils
-
-[Quels autres outils ont été utilisés?  Pourquoi?]

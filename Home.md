@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 2 - Projet Feet Dream
 
 ## Membres du groupe
 

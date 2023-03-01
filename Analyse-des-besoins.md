@@ -7,6 +7,7 @@ Dans le cadre du cours de dévelopement III, nous avons du chercher un client ay
 2. Présentation du client et de son domaine d'activité
 
 Notre client est la mère d'Antoine, qui souhaite lancer un service de réflexologie plantaire à domicile.
+
 3. Description du besoin
 
  Elle aurait besoin d'un site pour permettre à sa clientèle de prendre rendez-vous et consulter les différents services qu'elle propose. La cliente souhaite un site simple d'utilisation pour le plus grand nombre et souhaite pouvoir administrer le site et ses différentes pages.

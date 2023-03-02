@@ -23,7 +23,7 @@ La cliente souhaite un site simple d'utilisation pour le plus grand nombre et so
 ## Technologies choisies
 
 * Backend : NodeJs et mariaDB
-* Frontend : React ou Vue (choix non définitif, bien que React semble être le choix vers lequel nous souhaitons nous diriger)
+* Frontend : React
 
 
 ## Site du projet

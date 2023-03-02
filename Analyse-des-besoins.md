@@ -82,8 +82,6 @@ Possibilité d'un point de vue de la cliente de la création d'un truck mobile p
 
 ## Liste des utilisateurs
 
-* Administrateur : Tout droits d'accès. Equipe de développement, chargée de la conception de la plateforme web et de son maintient.
-
 * Gestionnaire : Accès privilégié pour notre cliente. Lui permet de s'occuper de la gestion du contenu informatif de sa plateforme, de ses rendez-vous. Lui donne l'accès à toutes ses fiches clients.
 
 * Visiteur : Accès en lecture au site web + interaction pour la prise de rdv. Toute personne visitant le site web.

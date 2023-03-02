@@ -90,10 +90,48 @@ Possibilité d'un point de vue de la cliente de la création d'un truck mobile p
 
 ## User Stories
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+1. En tant que visiteur, je souhaite voir les plages de rendez-vous disponibles (les plus proches en premier) sur un calendrier afin de pouvoir éventuellement prendre rendez-vous.
+
+1. En tant que visiteur, je souhaite pouvoir sélectionner une plage horaire disponible et remplir mes coordonnées afin de prendre un rendez-vous.
+
+1. En tant que gestionnaire, je souhaite pouvoir me connecter afin d'accéder aux fonctionnalités de gestion.
+
+1. En tant que gestionnaire, je souhaite pouvoir me déconnecter afin d’assurer un maximum de sécurité lorsque je quitte mon poste de travail / d’avoir un aperçu de ma plateforme en tant qu’invité.
+
+1. En tant que gestionnaire, je souhaite voir les rendez-vous pris sur mon calendrier afin de planifier mon emploi du temps.
+
+1. En tant que gestionnaire, je souhaite pouvoir créer un suivi par client afin de pouvoir mémoriser ses précédents rendez-vous, mes notes, etc…
+
+1. En tant que gestionnaire, je souhaite avoir accès à un suivi personnalisé par client afin de pouvoir voir les antécédents des clients et le compte-rendu de leurs précédents rendez-vous.
+
+1. En tant que gestionnaire, je souhaite pouvoir éditer le suivi d’un client afin de pouvoir mettre à jour ses informations.
+
+1. En tant que gestionnaire, je souhaite pouvoir supprimer le suivi d’un client afin de retirer les anciens clients.
+
+1. En tant que visiteur, je souhaite avoir des informations sur la réflexologie plantaire, le réflexologue (son parcours, ses formations) et les témoignages des anciens clients afin de me renseigner sur la pratique, les bienfaits qu’elle apporte.
+
+1. En tant que visiteur,  je souhaite voir le prix des séances afin d’être informé sur la tarification.
+
+1. En tant que gestionnaire, je souhaite avoir un espace où poster des vidéos et des liens afin de garder mes clients informés des nouvelles et fournir du contenu informatif additionnel.
+
+1. En tant que gestionnaire, je souhaite pouvoir mettre à jour cet espace vidéos/liens afin qu’il soit à jour à ma convenance.
+
+1. En tant que visiteur, je souhaite avoir accès aux articles/vidéos mis en ligne par le réflexologue régulièrement afin d’avoir des nouvelles sur la pratique ainsi que ses actualités.
+
+1. En tant que visiteur, je souhaite pouvoir ajouter des témoignages afin que d’autres personnes puissent connaître la qualité du service.
+
+1. En tant que gestionnaire, je souhaite pouvoir supprimer un témoignage si nécessaire afin d’éviter que des propos injurieux, grossiers, etc… ne soient présents sur mon site.
+
+1. En tant que visiteur, je souhaite recevoir un mail après avoir pris un rendez-vous afin d’en avoir la confirmation.
+
+1. En tant que visiteur, je souhaite recevoir un mail dans un délai raisonnable (à définir) avant le rendez-vous afin d’avoir un rappel de celui-ci.
+
+1. En tant que gestionnaire, je souhaite recevoir un mail lorsqu’un nouveau témoignage est publié afin d’être prévenu.
+
+1. En tant que gestionnaire, je souhaite modifier les tarifs afin de s’adapter à l’inflation.
+
+
+***
 
 
 > _[Toutes les User Stories utiles pour réaliser l'application._

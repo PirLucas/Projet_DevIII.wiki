@@ -2,7 +2,7 @@
 
 1. Présentation du client 
 
-Notre cliente est _**Anne-Isabelle Pennewaert**_, qui se trouve être la maman d'Antoine. Elle propose un service de réflexologie plantaire à domicile et se rend également de temps en temps chez ses clients, le tout en tant qu'activité complémentaire d'indépendante à coté de son travail principal dans les assurances.
+Notre cliente est _**Anne-Isabelle Pennewaert**_, qui se trouve être la maman d'Antoine. Elle propose un service de réflexologie plantaire chez elle et se rend également de temps en temps chez ses clients, le tout en tant qu'activité complémentaire d'indépendante à coté de son travail principal dans les assurances.
 
 
 # Contacts avec le client

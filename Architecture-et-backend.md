@@ -10,6 +10,8 @@ L'utilisateur interagit avec le frontend, ce qui enverra des requêtes GET ou PO
 
 _[ Toute information technique utile au projet.]_
 
+La base de donnée contiendra notamment des vidéos et très long textes.
+
 [ Pour rappel :
 
 - Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 

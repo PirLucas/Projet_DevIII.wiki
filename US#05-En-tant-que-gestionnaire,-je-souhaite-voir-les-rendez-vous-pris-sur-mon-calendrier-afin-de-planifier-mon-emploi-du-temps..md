@@ -4,12 +4,19 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans la base de donnée l'ensemble des rendez-vous pris pas ses clients. Le calendrier se présentera sous un format classique de cases, chaque case sera remplie par les rendez-vous s'affichant sous la forme: heure/lieu de rdv/nom client.
 
 
 # Critères d'acceptation
 
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+
+* Il y a un onglet calendrier
+* L'onglet calendrier est accessible uniquement par le gestionnaire
+* Le calendrier se présente au format classique de cases
+* On peut choisir la semaine/le mois affiché
+* Le calendrier se met à jour automatiquement à partir de la base de donnée
+* Les rendez-vous s'affichent sous la forme "heure/lieu de rdv/nom client"
 
 ## Validations fonctionnelles spécifiques à la US
 

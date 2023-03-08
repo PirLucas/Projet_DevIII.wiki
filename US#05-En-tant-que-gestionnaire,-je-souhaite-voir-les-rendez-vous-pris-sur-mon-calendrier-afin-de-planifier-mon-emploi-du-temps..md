@@ -15,13 +15,10 @@ La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+Le bouton "calendrier" du menu modifie le contenu de la page pour afficher le calendrier
+Le menu de choix de semaine/mois modifie le contenu du calendrier pour correspondre à la fourchette de temps choisie
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+
 
 ## Validations génériques
 

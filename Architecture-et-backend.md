@@ -98,5 +98,6 @@ Lorsqu'il s'agit de choisir entre MariaDB et MySQL, il n'y a pas de grande diff√
 
 2. Diagrammes
 
-[Sch√©mas EA / Relationnel de la DB]
+![image](https://user-images.githubusercontent.com/16897042/223870582-626777b2-0667-43ac-ac91-445c84815f88.png)
+
 [Texte expliquant les diagrammes et justifiant les choix de conception]

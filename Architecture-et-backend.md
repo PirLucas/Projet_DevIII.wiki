@@ -46,14 +46,11 @@ Exemple d'une requête GET: Quand l'utilisateur entre une url dans le navigateur
 
 # Base de données 
 
-[Technologie choisie]
+**MariaDB**
 
 1. Justification du choix 
 
 ![database](https://user-images.githubusercontent.com/92795126/223783871-695be590-9dc0-462f-bd5b-d03ef3e7df6a.png)
-
-
-Option choisie : **MariaDB**
 
 1. Justification du choix 
 

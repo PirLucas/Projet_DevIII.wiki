@@ -7,7 +7,7 @@ Nom                        | Pseudo Github | US perso   | US décrites | US imp
 ---------------            | ------------- | ---------- | ----------- | ----------
 Pironet Lucas              | PirLucas      | [Lien US]  | [Lien US]   | [Lien US] 
 Iglesias Carlos            | iglesias1602  | [Lien US]  | [Lien US]   | [Lien US] 
-Saucez Désiré              | Desirtouan    | [Lien US]  | [Lien US]   | [Lien US] 
+Saucez Désiré              | Desirtouan    | [US#06](https://github.com/PirLucas/Projet_DevIII/wiki/US%2306-En-tant-que-gestionnaire,-je-souhaite-pouvoir-cr%C3%A9er-un-suivi-par-client-afin-de-pouvoir-m%C3%A9moriser-ses-pr%C3%A9c%C3%A9dents-rendez-vous,-mes-notes,-etc%E2%80%A6)  | [Lien US]   | [Lien US] 
 Moens Pennewaert Antoine   | Fire-Aspect   | [Lien US]  | [Lien US]   | [Lien US] 
 
 

@@ -27,6 +27,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 ![image](https://user-images.githubusercontent.com/93054207/223770202-6580ab5f-2ac4-4b0e-8e27-d5543c85abd2.png)
 
+Etant donné que l'app sera single page, les différentes routes seront unifiées à l'avenir. La structure des fichiers est fort susceptible de changer.
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 

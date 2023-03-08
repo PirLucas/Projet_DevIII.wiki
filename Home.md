@@ -3,12 +3,12 @@
 
 ## Membres du groupe
 
-Nom                        | Pseudo Github | US perso   | US décrites    | US implémentées 
----------------            | ------------- | ---------- | -------------- | ----------
-Pironet Lucas              | PirLucas      | [Lien US]  | [US#01](https://github.com/PirLucas/Projet_DevIII/wiki/Backlog#us1)  | [Lien US] 
-Iglesias Carlos            | iglesias1602  | [Lien US]  | [Lien US]  | [Lien US] 
-Saucez Désiré              | Desirtouan    | [Lien US]  | [Lien US]  | [Lien US] 
-Moens Pennewaert Antoine   | Fire-Aspect   | [Lien US]  | [Lien US]  | [Lien US] 
+Nom                        | Pseudo Github | US perso   | US décrites | US implémentées 
+---------------            | ------------- | ---------- | ----------- | ----------
+Pironet Lucas              | PirLucas      | [Lien US]  | [Lien US]   | [Lien US] 
+Iglesias Carlos            | iglesias1602  | [Lien US]  | [Lien US]   | [Lien US] 
+Saucez Désiré              | Desirtouan    | [Lien US]  | [Lien US]   | [Lien US] 
+Moens Pennewaert Antoine   | Fire-Aspect   | [Lien US]  | [Lien US]   | [Lien US] 
 
 
 ## Description du projet

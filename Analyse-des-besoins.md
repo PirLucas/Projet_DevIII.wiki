@@ -17,7 +17,7 @@ Discussions en visio-conférence via le logiciel Discord.
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |         20/02    |      Premier meeting avec la cliente afin qu'elle nous détaille les besoins de sa future plateforme, ainsi que pour une meilleure compréhension du contexte métier pour chaque membre du projet.                   |          La cliente est motivée par le projet et nous a donné beaucoup d'idées précises concernant ce qu'elle souhaite voir implémenter.          |
-|              |                       |                    |
+|         07/03    |      Lecture des US avec la cliente, vérification de la bonne compréhension de ses besoins                 | Précision de la durée des rappels par mail + délai max d'annulation rdv. Fonction validation des témoignages plutôt que suppression possible après publication. Demande d'ajout des liens vers les réseaux sociaux en bas de page. Demande que les témoignages soit publiés dans une forme de pied (pour la UI).          |
 |              |                       |                    |
 
 

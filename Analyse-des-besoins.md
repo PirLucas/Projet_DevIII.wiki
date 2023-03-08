@@ -128,6 +128,7 @@ Possibilité d'un point de vue de la cliente de la création d'un truck mobile p
 
 20. [US#20](https://github.com/PirLucas/Projet_DevIII/wiki/US%2320-En-tant-que-gestionnaire,-je-souhaite-modifier-les-tarifs-afin-de-s%E2%80%99adapter-%C3%A0-l%E2%80%99inflation.) En tant que gestionnaire, je souhaite modifier les tarifs afin de s’adapter à l’inflation.
 
+21. [US#21](https://github.com/PirLucas/Projet_DevIII/wiki/US%2321-En-tant-que-visiteur,-je-souhaite-avoir-acc%C3%A8s-aux-liens-des-r%C3%A9seaux-sociaux-de-la-personne-gestionnaire-directement-sur-chaque-bas-de-page-afin-de-pouvoir-le-contacter-plus-rapidement.) En tant que visiteur, je souhaite avoir accès aux liens des réseaux sociaux de la personne gestionnaire directement sur chaque bas de page afin de pouvoir le contacter plus rapidement.
 
 ***
 

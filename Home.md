@@ -22,7 +22,7 @@ La cliente souhaite un site simple d'utilisation pour le plus grand nombre et so
 
 ## Technologies choisies
 
-* Backend : NodeJs et mariaDB
+* Backend : NodeJs, Express et mariaDB
 * Frontend : React
 
 

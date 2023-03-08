@@ -15,8 +15,8 @@ La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans
 
 ## Validations fonctionnelles spécifiques à la US
 
-Le bouton "calendrier" du menu modifie le contenu de la page pour afficher le calendrier
-Le menu de choix de semaine/mois modifie le contenu du calendrier pour correspondre à la fourchette de temps choisie
+* Le bouton "calendrier" du menu modifie le contenu de la page pour afficher le calendrier
+* Le menu de choix de semaine/mois modifie le contenu du calendrier pour correspondre à la fourchette de temps choisie
 
 
 

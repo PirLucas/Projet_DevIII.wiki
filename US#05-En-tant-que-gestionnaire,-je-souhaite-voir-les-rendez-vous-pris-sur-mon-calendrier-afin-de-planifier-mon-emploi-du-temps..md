@@ -1,6 +1,3 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
@@ -8,8 +5,6 @@ La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans
 
 
 # Critères d'acceptation
-
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
 
 * Il y a un onglet calendrier
 * L'onglet calendrier est accessible uniquement par le gestionnaire
@@ -46,7 +41,6 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
 
 L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il est accessible à côté des autres onglet du menu principal du site situé en haut de la page.
 
@@ -58,7 +52,6 @@ L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il e
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
 
 * La base de donnée doit être fonctionnelle et comporter les tables rendez-vous et clients
 * Le lien entre code node.js et base de donnée doit être fonctionnel
@@ -75,7 +68,6 @@ L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il e
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
 
 La DB est utilisée en lecture, le calendrier ira chercher l'ensemble du contenu de la table rendez-vous correspondant a la semaine/le mois demandé.
 

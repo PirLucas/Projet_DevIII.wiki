@@ -30,6 +30,7 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que c'est une technologie très utilisée sur Internet ]
 
 2. Organisation du code
+
 ![image](https://user-images.githubusercontent.com/93054207/223770202-6580ab5f-2ac4-4b0e-8e27-d5543c85abd2.png)
 
 

@@ -8,7 +8,7 @@ Nom                        | Pseudo Github | US perso   | US décrites | US imp
 Pironet Lucas              | PirLucas      | [US#05](https://github.com/PirLucas/Projet_DevIII/wiki/US%2305-En-tant-que-gestionnaire,-je-souhaite-voir-les-rendez-vous-pris-sur-mon-calendrier-afin-de-planifier-mon-emploi-du-temps.) | [Lien US]   | [Lien US] 
 Iglesias Carlos            | iglesias1602  | [US#02](https://github.com/PirLucas/Projet_DevIII/wiki/US%2302-En-tant-que-visiteur,-je-souhaite-pouvoir-s%C3%A9lectionner-une-plage-horaire-disponible-et-remplir-mes-coordonn%C3%A9es-afin-de-prendre-un-rendez-vous.)  | [Lien US]   | [Lien US] 
 Saucez Désiré              | Desirtouan    | [US#06](https://github.com/PirLucas/Projet_DevIII/wiki/US%2306-En-tant-que-gestionnaire,-je-souhaite-pouvoir-cr%C3%A9er-un-suivi-par-client-afin-de-pouvoir-m%C3%A9moriser-ses-pr%C3%A9c%C3%A9dents-rendez-vous,-mes-notes,-etc%E2%80%A6)  | [Lien US]   | [Lien US] 
-Moens Pennewaert Antoine   | Fire-Aspect   | [Lien US]  | [Lien US]   | [Lien US] 
+Moens Pennewaert Antoine   | Fire-Aspect   | [US#15](https://github.com/PirLucas/Projet_DevIII/wiki/US%2315-En-tant-que-visiteur,-je-souhaite-pouvoir-ajouter-des-témoignages-afin-que-d’autres-personnes-puissent-connaître-la-qualité-du-service.)  | [Lien US]   | [Lien US] 
 
 
 ## Description du projet

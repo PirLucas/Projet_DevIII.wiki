@@ -78,7 +78,7 @@ Possibilité d'un point de vue de la cliente de la création d'un truck mobile p
 **Feature coming soon...**
 
 
-# [Backlog](https://github.com/PirLucas/Projet_DevIII/wiki/Backlog)
+# Backlog
 
 ## Liste des utilisateurs
 
@@ -88,45 +88,45 @@ Possibilité d'un point de vue de la cliente de la création d'un truck mobile p
 
 ## User Stories
 
-1. En tant que visiteur, je souhaite voir les plages de rendez-vous disponibles (les plus proches en premier) sur un calendrier afin de pouvoir éventuellement prendre rendez-vous.
+1. [US#01](https://github.com/PirLucas/Projet_DevIII/wiki/US%2301-En-tant-que-visiteur,-je-souhaite-voir-les-plages-de-rendez-vous-disponibles-(les-plus-proches-en-premier)-sur-un-calendrier-afin-de-pouvoir-%C3%A9ventuellement-prendre-rendez-vous.) En tant que visiteur, je souhaite voir les plages de rendez-vous disponibles (les plus proches en premier) sur un calendrier afin de pouvoir éventuellement prendre rendez-vous. 
 
-2. En tant que visiteur, je souhaite pouvoir sélectionner une plage horaire disponible et remplir mes coordonnées afin de prendre un rendez-vous.
+2. [US#02](https://github.com/PirLucas/Projet_DevIII/wiki/US%2302-En-tant-que-visiteur,-je-souhaite-pouvoir-s%C3%A9lectionner-une-plage-horaire-disponible-et-remplir-mes-coordonn%C3%A9es-afin-de-prendre-un-rendez-vous.) En tant que visiteur, je souhaite pouvoir sélectionner une plage horaire disponible et remplir mes coordonnées afin de prendre un rendez-vous.
 
-3. En tant que gestionnaire, je souhaite pouvoir me connecter afin d'accéder aux fonctionnalités de gestion.
+3. [US#03](https://github.com/PirLucas/Projet_DevIII/wiki/US%2303-En-tant-que-gestionnaire,-je-souhaite-pouvoir-me-connecter-afin-d'acc%C3%A9der-aux-fonctionnalit%C3%A9s-de-gestion.) En tant que gestionnaire, je souhaite pouvoir me connecter afin d'accéder aux fonctionnalités de gestion.
 
-4. En tant que gestionnaire, je souhaite pouvoir me déconnecter afin d’assurer un maximum de sécurité lorsque je quitte mon poste de travail / d’avoir un aperçu de ma plateforme en tant qu’invité.
+4. [US#04](https://github.com/PirLucas/Projet_DevIII/wiki/US%2304-En-tant-que-gestionnaire,-je-souhaite-pouvoir-me-d%C3%A9connecter-afin-d%E2%80%99assurer-un-maximum-de-s%C3%A9curit%C3%A9-lorsque-je-quitte-mon-poste-de-travail---d%E2%80%99avoir-un-aper%C3%A7u-de-ma-plateforme-en-tant-qu%E2%80%99invit%C3%A9.) En tant que gestionnaire, je souhaite pouvoir me déconnecter afin d’assurer un maximum de sécurité lorsque je quitte mon poste de travail / d’avoir un aperçu de ma plateforme en tant qu’invité.
 
-5. En tant que gestionnaire, je souhaite voir les rendez-vous pris sur mon calendrier afin de planifier mon emploi du temps.
+5. [US#05](https://github.com/PirLucas/Projet_DevIII/wiki/US%2305-En-tant-que-gestionnaire,-je-souhaite-voir-les-rendez-vous-pris-sur-mon-calendrier-afin-de-planifier-mon-emploi-du-temps.) En tant que gestionnaire, je souhaite voir les rendez-vous pris sur mon calendrier afin de planifier mon emploi du temps.
 
-6. En tant que gestionnaire, je souhaite pouvoir créer un suivi par client afin de pouvoir mémoriser ses précédents rendez-vous, mes notes, etc…
+6. [US#06](https://github.com/PirLucas/Projet_DevIII/wiki/US%2306-En-tant-que-gestionnaire,-je-souhaite-pouvoir-cr%C3%A9er-un-suivi-par-client-afin-de-pouvoir-m%C3%A9moriser-ses-pr%C3%A9c%C3%A9dents-rendez-vous,-mes-notes,-etc%E2%80%A6) En tant que gestionnaire, je souhaite pouvoir créer un suivi par client afin de pouvoir mémoriser ses précédents rendez-vous, mes notes, etc…
 
-7. En tant que gestionnaire, je souhaite avoir accès à un suivi personnalisé par client afin de pouvoir voir les antécédents des clients et le compte-rendu de leurs précédents rendez-vous.
+7. [US#07](https://github.com/PirLucas/Projet_DevIII/wiki/US%2307-En-tant-que-gestionnaire,-je-souhaite-avoir-acc%C3%A8s-%C3%A0-un-suivi-personnalis%C3%A9-par-client-afin-de-pouvoir-voir-les-ant%C3%A9c%C3%A9dents-des-clients-et-le-compte-rendu-de-leurs-pr%C3%A9c%C3%A9dents-rendez-vous.) En tant que gestionnaire, je souhaite avoir accès à un suivi personnalisé par client afin de pouvoir voir les antécédents des clients et le compte-rendu de leurs précédents rendez-vous.
 
-8. En tant que gestionnaire, je souhaite pouvoir éditer le suivi d’un client afin de pouvoir mettre à jour ses informations.
+8. [US#08](https://github.com/PirLucas/Projet_DevIII/wiki/US%2308-En-tant-que-gestionnaire,-je-souhaite-pouvoir-%C3%A9diter-le-suivi-d%E2%80%99un-client-afin-de-pouvoir-mettre-%C3%A0-jour-ses-informations.) En tant que gestionnaire, je souhaite pouvoir éditer le suivi d’un client afin de pouvoir mettre à jour ses informations.
 
-9. En tant que gestionnaire, je souhaite pouvoir supprimer le suivi d’un client afin de retirer les anciens clients.
+9. [US#09](https://github.com/PirLucas/Projet_DevIII/wiki/US%2309-En-tant-que-gestionnaire,-je-souhaite-pouvoir-supprimer-le-suivi-d%E2%80%99un-client-afin-de-retirer-les-anciens-clients.) En tant que gestionnaire, je souhaite pouvoir supprimer le suivi d’un client afin de retirer les anciens clients.
 
-10. En tant que visiteur, je souhaite avoir des informations sur la réflexologie plantaire, le réflexologue (son parcours, ses formations) et les témoignages des anciens clients afin de me renseigner sur la pratique, les bienfaits qu’elle apporte.
+10. [US#10](https://github.com/PirLucas/Projet_DevIII/wiki/US%2310-En-tant-que-visiteur,-je-souhaite-avoir-des-informations-sur-la-r%C3%A9flexologie-plantaire,-le-r%C3%A9flexologue-(son-parcours,-ses-formations)-et-les-t%C3%A9moignages-des-anciens-clients-afin-de-me-renseigner-sur-la-pratique,-les-bienfaits-qu%E2%80%99elle-apporte.) En tant que visiteur, je souhaite avoir des informations sur la réflexologie plantaire, le réflexologue (son parcours, ses formations) et les témoignages des anciens clients afin de me renseigner sur la pratique, les bienfaits qu’elle apporte.
 
-11. En tant que visiteur,  je souhaite voir le prix des séances afin d’être informé sur la tarification.
+11. [US#11](https://github.com/PirLucas/Projet_DevIII/wiki/US%2311-En-tant-que-visiteur,-je-souhaite-voir-le-prix-des-s%C3%A9ances-afin-d%E2%80%99%C3%AAtre-inform%C3%A9-sur-la-tarification.) En tant que visiteur,  je souhaite voir le prix des séances afin d’être informé sur la tarification.
 
-12. En tant que gestionnaire, je souhaite avoir un espace où poster des vidéos et des liens afin de garder mes clients informés des nouvelles et fournir du contenu informatif additionnel.
+12. [US#12](https://github.com/PirLucas/Projet_DevIII/wiki/US%2312-En-tant-que-gestionnaire,-je-souhaite-avoir-un-espace-o%C3%B9-poster-des-vid%C3%A9os-et-des-liens-afin-de-garder-mes-clients-inform%C3%A9s-des-nouvelles-et-fournir-du-contenu-informatif-additionnel.) En tant que gestionnaire, je souhaite avoir un espace où poster des vidéos et des liens afin de garder mes clients informés des nouvelles et fournir du contenu informatif additionnel.
 
-13. En tant que gestionnaire, je souhaite pouvoir mettre à jour cet espace vidéos/liens afin qu’il soit à jour à ma convenance.
+13. [US#13](https://github.com/PirLucas/Projet_DevIII/wiki/US%2313-En-tant-que-gestionnaire,-je-souhaite-pouvoir-mettre-%C3%A0-jour-cet-espace-vid%C3%A9os-liens-afin-qu%E2%80%99il-soit-%C3%A0-jour-%C3%A0-ma-convenance.) En tant que gestionnaire, je souhaite pouvoir mettre à jour cet espace vidéos/liens afin qu’il soit à jour à ma convenance.
 
-14. En tant que visiteur, je souhaite avoir accès aux articles/vidéos mis en ligne par le réflexologue régulièrement afin d’avoir des nouvelles sur la pratique ainsi que ses actualités.
+14. [US#14](https://github.com/PirLucas/Projet_DevIII/wiki/US%2314-En-tant-que-visiteur,-je-souhaite-avoir-acc%C3%A8s-aux-articles-vid%C3%A9os-mis-en-ligne-par-le-r%C3%A9flexologue-r%C3%A9guli%C3%A8rement-afin-d%E2%80%99avoir-des-nouvelles-sur-la-pratique-ainsi-que-ses-actualit%C3%A9s.) En tant que visiteur, je souhaite avoir accès aux articles/vidéos mis en ligne par le réflexologue régulièrement afin d’avoir des nouvelles sur la pratique ainsi que ses actualités.
 
-15. En tant que visiteur, je souhaite pouvoir ajouter des témoignages afin que d’autres personnes puissent connaître la qualité du service.
+15. [US#15](https://github.com/PirLucas/Projet_DevIII/wiki/US%2315-En-tant-que-visiteur,-je-souhaite-pouvoir-ajouter-des-t%C3%A9moignages-afin-que-d%E2%80%99autres-personnes-puissent-conna%C3%AEtre-la-qualit%C3%A9-du-service.) En tant que visiteur, je souhaite pouvoir ajouter des témoignages afin que d’autres personnes puissent connaître la qualité du service.
 
-16. En tant que gestionnaire, je souhaite pouvoir supprimer un témoignage si nécessaire afin d’éviter que des propos injurieux, grossiers, etc… ne soient présents sur mon site.
+16. [US#16](https://github.com/PirLucas/Projet_DevIII/wiki/US%2316-En-tant-que-gestionnaire,-je-souhaite-pouvoir-supprimer-un-t%C3%A9moignage-si-n%C3%A9cessaire-afin-d%E2%80%99%C3%A9viter-que-des-propos-injurieux,-grossiers,-etc%E2%80%A6-ne-soient-pr%C3%A9sents-sur-mon-site.) En tant que gestionnaire, je souhaite pouvoir supprimer un témoignage si nécessaire afin d’éviter que des propos injurieux, grossiers, etc… ne soient présents sur mon site.
 
-17. En tant que visiteur, je souhaite recevoir un mail après avoir pris un rendez-vous afin d’en avoir la confirmation.
+17. [US#17](https://github.com/PirLucas/Projet_DevIII/wiki/US%2317-En-tant-que-visiteur,-je-souhaite-recevoir-un-mail-apr%C3%A8s-avoir-pris-un-rendez-vous-afin-d%E2%80%99en-avoir-la-confirmation.)En tant que visiteur, je souhaite recevoir un mail après avoir pris un rendez-vous afin d’en avoir la confirmation.
 
-18. En tant que visiteur, je souhaite recevoir un mail dans un délai raisonnable (à définir) avant le rendez-vous afin d’avoir un rappel de celui-ci.
+18. [US#18](https://github.com/PirLucas/Projet_DevIII/wiki/US%2318-En-tant-que-visiteur,-je-souhaite-recevoir-un-mail-dans-un-d%C3%A9lai-de-48h-avant-le-rendez-vous-afin-d%E2%80%99avoir-un-rappel-de-celui-ci.) En tant que visiteur, je souhaite recevoir un mail dans un délai raisonnable (à définir) avant le rendez-vous afin d’avoir un rappel de celui-ci.
 
-19. En tant que gestionnaire, je souhaite recevoir un mail lorsqu’un nouveau témoignage est publié afin d’être prévenu.
+19. [US#19](https://github.com/PirLucas/Projet_DevIII/wiki/US%2319-En-tant-que-gestionnaire,-je-souhaite-recevoir-un-mail-lorsqu%E2%80%99un-nouveau-t%C3%A9moignage-est-publi%C3%A9-afin-d%E2%80%99%C3%AAtre-pr%C3%A9venu.) En tant que gestionnaire, je souhaite recevoir un mail lorsqu’un nouveau témoignage est publié afin d’être prévenu.
 
-20. En tant que gestionnaire, je souhaite modifier les tarifs afin de s’adapter à l’inflation.
+20. [US#20](https://github.com/PirLucas/Projet_DevIII/wiki/US%2320-En-tant-que-gestionnaire,-je-souhaite-modifier-les-tarifs-afin-de-s%E2%80%99adapter-%C3%A0-l%E2%80%99inflation.) En tant que gestionnaire, je souhaite modifier les tarifs afin de s’adapter à l’inflation.
 
 
 ***

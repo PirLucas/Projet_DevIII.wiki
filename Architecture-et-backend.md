@@ -15,15 +15,20 @@ La base de donnée contiendra notamment des vidéos et très long textes.
 
 1. Justification du choix 
 
-Nous avons choisit Node.js pour notre backend par rapport à ses concurrent pour plusieurs raisons : 
+Parmi les choix possible pour le backend nous avions Fast API, Node.js et Django.   
+  
+### Django ?
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Django est une technologie utilisant du python comme langage de développement, nous trouvons préférable d'utiliser le même langage pour tout le projet (Javascript), pour un soucis de cohérence et de faciliter de développement nous préférons nous tourner vers une technologie js. 
+Django a un ORM intégrer qui facilite la communication avec les db, cependant dans notre site nous n'avons que quelques tables dans notre db et pas beaucoup de données à traiter, cette avantage de Django ne nous sert pas à grand chose. Django dispose d'un système d'administration automatique qui permet aux développeurs de gérer facilement le contenu et les utilisateurs de l'application, dans notre cas nous n'avons que 2 types d'utilisateurs, les visiteurs et la gestionnaire, de plus leurs contenu est plutôt similaire, ce qui rend aussi cet avantage pas très utile. 
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+### FastAPI
+
+FastAPI est aussi une technologie en python, nous relevons de nouveau l'argument de la cohérence des langages frontend et backend. FastAPI est aussi connu pour le typage fort d'origine qui permet une réduction des erreurs, nous pouvons facilement intégrer ce comportement via les très nombreux modules de Node.js. Cette technologie est aussi connue pour ses performances, chose pour laquelle Node.js est aussi notoirement connu. 
+
+### Conclusion
+
+Node.js, premièrement pris pour la cohérence de langage avec le frontend, son large écosystème de modules et de bibliothèques open sources permettent de faciliter le développement, coupler avec sa grande communauté active et la documentation qui en découle, notre choix c'est posé sur cette solution. 
 
 2. Organisation du code
 

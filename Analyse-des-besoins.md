@@ -118,7 +118,7 @@ Possibilité d'un point de vue de la cliente de la création d'un truck mobile p
 
 15. [US#15](https://github.com/PirLucas/Projet_DevIII/wiki/US%2315-En-tant-que-visiteur,-je-souhaite-pouvoir-ajouter-des-t%C3%A9moignages-afin-que-d%E2%80%99autres-personnes-puissent-conna%C3%AEtre-la-qualit%C3%A9-du-service.) En tant que visiteur, je souhaite pouvoir ajouter des témoignages afin que d’autres personnes puissent connaître la qualité du service.
 
-16. [US#16](https://github.com/PirLucas/Projet_DevIII/wiki/US%2316-En-tant-que-gestionnaire,-je-souhaite-pouvoir-supprimer-un-t%C3%A9moignage-si-n%C3%A9cessaire-afin-d%E2%80%99%C3%A9viter-que-des-propos-injurieux,-grossiers,-etc%E2%80%A6-ne-soient-pr%C3%A9sents-sur-mon-site.) En tant que gestionnaire, je souhaite pouvoir supprimer un témoignage si nécessaire afin d’éviter que des propos injurieux, grossiers, etc… ne soient présents sur mon site.
+16. [US#16](https://github.com/PirLucas/Projet_DevIII/wiki/US%2316-En-tant-que-gestionnaire,-je-souhaite-pouvoir-valider-un-t%C3%A9moignage-avant-sa-publication-afin-d%E2%80%99%C3%A9viter-que-des-propos-injurieux,-grossiers,-etc%E2%80%A6-ne-soient-pr%C3%A9sents-sur-mon-site.) En tant que gestionnaire, je souhaite pouvoir valider un témoignage avant sa publication afin d’éviter que des propos injurieux, grossiers, etc… ne soient présents sur mon site.
 
 17. [US#17](https://github.com/PirLucas/Projet_DevIII/wiki/US%2317-En-tant-que-visiteur,-je-souhaite-recevoir-un-mail-apr%C3%A8s-avoir-pris-un-rendez-vous-afin-d%E2%80%99en-avoir-la-confirmation.)En tant que visiteur, je souhaite recevoir un mail après avoir pris un rendez-vous afin d’en avoir la confirmation.
 

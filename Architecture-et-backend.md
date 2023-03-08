@@ -4,11 +4,7 @@
 
 
 
-_[Explication textuelle du schéma]_
-
 L'utilisateur interagit avec le frontend, ce qui enverra des requêtes GET ou POST au serveur web. Le code en node.js reçoit ces requêtes et les transmets à la base de donnée si nécessaire. Une fois la réponse reçue, le serveur renvoie un fichier json qui sera reçu par le frontend.
-
-_[ Toute information technique utile au projet.]_
 
 La base de donnée contiendra notamment des vidéos et très long textes.
 

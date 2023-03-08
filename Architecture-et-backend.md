@@ -8,12 +8,6 @@ L'utilisateur interagit avec le frontend, ce qui enverra des requêtes GET ou PO
 
 La base de donnée contiendra notamment des vidéos et très long textes.
 
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
 
 # Backend
 

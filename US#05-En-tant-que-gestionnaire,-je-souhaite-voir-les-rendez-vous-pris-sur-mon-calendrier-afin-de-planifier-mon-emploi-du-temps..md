@@ -48,6 +48,8 @@ Par ex :
 ## Emplacement
 [Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
 
+L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il est accessible à côté des autres onglet du menu principal du site situé en haut de la page.
+
 ## Maquettes
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
@@ -57,6 +59,11 @@ Par ex :
 ## Prérequis
 
 [Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+
+* La base de donnée doit être fonctionnelle et comporter les tables rendez-vous et clients
+* Le lien entre code node.js et base de donnée doit être fonctionnel
+* Le site doit déjà avoir un menu principal afin de pouvoir y mettre l'onglet
+* La gestionnaire du site doit pouvoir s'identifier
 
 ## Utilisation de l'API
 
@@ -70,10 +77,17 @@ Par ex :
 
 [Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
 
+La DB est utilisée en lecture, le calendrier ira chercher l'ensemble du contenu de la table rendez-vous correspondant a la semaine/le mois demandé.
+
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- Créer l'onglet calendrier (frontend)
+- Créer le fichier js qui contiendra l'ensemble des fonctionnalités (backend)
+- Faire en sorte que cliquer sur l'onglet fasse apparaitre la page (backend)
+- Mettre un calendrier dans la page
+- Mettre un menu de choix de mois/semaine qui modifie le contenu affiché par le calendrier
+- Lors de l'affichage de la page, une requête SQL doit être faite pour obtenir le contenu de la table rdv
+- Le contenu récupéré s'affiche dans le calendrier au bon endroit, au bon format
 ... 
 
-+ Estimation du temps de réalisation
++ longtemps

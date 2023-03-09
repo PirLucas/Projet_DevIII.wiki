@@ -16,13 +16,12 @@ Le visiteur a accès à une page "Prise de rendez-vous" où se trouve un formula
 - Quand on clique sur le bouton "envoyer" toutes les infos sont correctement transmise à la base de données et on sait bien les afficher
 
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+Par exemple : 
 
 * Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
     - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
     - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+
 
 ## Validations génériques
 

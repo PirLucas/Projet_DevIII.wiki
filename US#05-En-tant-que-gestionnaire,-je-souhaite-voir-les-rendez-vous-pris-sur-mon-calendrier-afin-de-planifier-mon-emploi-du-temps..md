@@ -80,4 +80,6 @@ La DB est utilisée en lecture, le calendrier ira chercher l'ensemble du contenu
 - Le contenu récupéré s'affiche dans le calendrier au bon endroit, au bon format
 ... 
 
-+ longtemps
++ 10 heures estimées
+
+Auteur: Lucas Pironet

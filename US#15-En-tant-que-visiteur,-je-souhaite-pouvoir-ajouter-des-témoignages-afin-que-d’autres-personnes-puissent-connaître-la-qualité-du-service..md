@@ -1,17 +1,15 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser une note sous forme de pied sur 5 dans une page spécifique dans l'onglet d'information. Il doivent correctement rentrer leurs nom, prénom et email utiliser pour prendre leurs rendez-vous. Le visiteur serra informé via une petite phrase d'information en dessous du formulaire pour savoir si le témoignage à bien été envoyé pour validation par le gestionnaire ou si la combinaison nom/prénom/email n'est pas répertorié comme client ayant déjà pris une séance. 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+- Un visiteur peut laisser un témoignage et une note sous forme de pied via un formulaire. 
+- Une phrase informe le visiteur si le témoignage à été envoyé pour validation par le gestionnaire ou si il n'est par connu de notre base de donnée.
+
 
 ## Validations fonctionnelles spécifiques à la US
+
 
 [Par exemple : 
 * Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  

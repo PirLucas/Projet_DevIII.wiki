@@ -43,7 +43,8 @@ L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il e
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://user-images.githubusercontent.com/93054207/223955570-8a782995-c794-4f0f-876b-98ce17822720.png)
+
 
 # Dépendances techniques
 

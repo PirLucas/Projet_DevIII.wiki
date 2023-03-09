@@ -58,11 +58,11 @@ L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il e
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+difficile à dire pour le moment
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+difficile à dire pour le moment
 
 ## Impact sur la DB
 

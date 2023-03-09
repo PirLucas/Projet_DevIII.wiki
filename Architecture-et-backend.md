@@ -41,6 +41,9 @@ Etant donné que l'app sera single page, les différentes routes seront unifiée
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
+
+->voir diagramme DB
+
 [Explication textuelle du diagramme de classes]
 
 4. Fonctionnement

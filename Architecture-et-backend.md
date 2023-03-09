@@ -48,6 +48,10 @@ Etant donné que l'app sera single page, les différentes routes seront unifiée
 
 Exemple d'une requête GET: Quand l'utilisateur entre une url dans le navigateur, cela envoie une requête HTTP GET vers le serveur web, le fichier app.js contiens les différentes routes utilisées par le site, si l'url correspond à l'une des routes, le fichier correspondant du dossier routes contient les actions a effectuer. Cette action peut être d'envoyer une requête SQL à la base de donnée, avec laquelle le serveur s'est connecté au préalable avec le fichier "dbPool.js", le serveur récupere la réponse qu'il peut ensuite traiter. Dans ce cas-ci il va la renvoyer sous format JSON vers le navigateur.
 
+5. Bibliographie
+
+- [ChatGPT](https://openai.com/blog/chatgpt)
+
 # Base de données 
 
 **MariaDB**

@@ -15,6 +15,9 @@ Ce calendrier doit être bien visible sur le site web, et la taille de la police
 
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
 
+- Un onglet calendrier affiche les heures de travail et les heures qui ne sont plus disponibles.
+- Il y a un bouton qui redirigera l'utilisateur vers l'onglet prise de rendez-vous.
+
 ## Validations fonctionnelles spécifiques à la US
 
 [Par exemple : 
@@ -44,6 +47,8 @@ Par ex :
 
 ## Emplacement
 [Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Sur la page principale du site web, vous trouverez un aperçu du calendrier sous forme de vignette. Lorsque vous cliquez sur ce calendrier, une fenêtre contenant un calendrier plus grand s'affiche à l'écran.
 
 ## Maquettes
 

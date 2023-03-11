@@ -1,10 +1,14 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Le visiteur dispose d'une interface de pré-rendez-vous, où il peut voir les horaires disponibles dans un calendrier, avant de prendre un rendez-vous.
+
+Dans ce calendrier, il peut voir les heures qui ont déjà été prises, c'est-à-dire les heures où un rendez-vous a déjà été programmé, et il aura donc également la possibilité de voir les heures où le rendez-vous peut être pris.
+
+Les heures où il y a déjà un rendez-vous seront en gris, les plages horaires où il y a de la disponibilité seront en vert et les heures où il n'y a pas de travail seront en blanc.
+
+Ce calendrier doit être bien visible sur le site web, et la taille de la police doit être considérable, ce qui améliore la visibilité du site pour les personnes qui peuvent avoir certains problèmes de vue.
 
 
 # Critères d'acceptation

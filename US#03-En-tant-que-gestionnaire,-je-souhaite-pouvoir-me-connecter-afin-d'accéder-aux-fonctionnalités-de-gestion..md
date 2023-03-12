@@ -2,7 +2,7 @@
 
 # Description, intérêt et objectif
 
-La gestionnaire du site doit avoir accès à un moyen d'authentification qui lui permettra de s'identifier et d'accéder à diverses fonctionnalités lui permettant de gérer le site.
+La gestionnaire du site doit avoir accès à un moyen d'authentification qui lui permettra de s'identifier et d'accéder à diverses fonctionnalités lui permettant de gérer le site. La page d'authentification ne devrait être accessible que par la gestionnaire.
 
 
 # Critères d'acceptation

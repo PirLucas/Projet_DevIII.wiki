@@ -1,10 +1,7 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Les visiteurs du site ont accès à l'onglet ou la gestionnaire partage des médias afin de rester au courant des actualités partagées par la gestionnaire. Les clients ne peuvent bien sur que voir le contenu proposé.
 
 
 # Critères d'acceptation

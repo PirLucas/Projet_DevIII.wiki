@@ -1,7 +1,9 @@
 
 # Description, intérêt et objectif
 
+La gestionnaire à accès à un menu lui permettant de créer un suivi d'un client. Ce suivi contiens notamment: l'historique de ses rendez-vous, les notes prises par la gestionnaire à son sujet, etc...Elle peut ensuite le modifier.
 
+Le suivi est ensuite enregistré dans la base de donnée.
 
 
 # Critères d'acceptation

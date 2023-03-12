@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+La gestionnaire peut modifier les suivi qu'elle à créé. Cela lui permettra de s'assurer que le suivi est bien à jour et d'offrir un meilleur service.
 
 
 # Critères d'acceptation

@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Le site disposera en permanence en bas de page de liens redirigeant vers les différents réseaux sociaux de la gestionnaire. Les visiteurs du site pourront y accéder afin de contacter la gestionnaire ou s'informer.
 
 
 # Critères d'acceptation

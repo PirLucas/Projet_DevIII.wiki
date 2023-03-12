@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Les médias partagés dans l'onglet dédié par la gestionnaire doivent pouvoir être modifiés/supprimés par la gestionnaire selon son bon vouloir. 
 
 
 # Critères d'acceptation

@@ -1,9 +1,7 @@
 
 # Description, intérêt et objectif
 
-La gestionnaire a accès à un onglet "suivi", qui lui permettra de sélectionner un client afin de voir les détails de celui-ci. Ce détails sont notamment: l'historique de ses rendez-vous, les notes prises par la gestionnaire à son sujet, etc...
 
-Toutes ces infos sont stockées dans la base de donnée.
 
 
 # Critères d'acceptation

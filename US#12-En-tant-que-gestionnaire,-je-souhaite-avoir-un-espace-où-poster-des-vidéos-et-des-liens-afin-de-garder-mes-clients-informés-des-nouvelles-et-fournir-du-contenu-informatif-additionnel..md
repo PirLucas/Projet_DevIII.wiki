@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Le site à un onglet ou la gestionnaire peut poster des vidéos et des liens qu'elle souhaite partager avec sa clientèle. Une fois posté le contenu est envoyé dans la base de donnée.
 
 
 # Critères d'acceptation

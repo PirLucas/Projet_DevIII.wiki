@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+La gestionnaire du site doit avoir accès à un moyen d'authentification qui lui permettra de s'identifier et d'accéder à diverses fonctionnalités lui permettant de gérer le site.
 
 
 # Critères d'acceptation

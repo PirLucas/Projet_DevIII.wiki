@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Un client ayant pris rendez-vous recevra un mail sur l'adresse utilisée pour la prise de rendez-vous dans les 48 heures avant celui-ci afin de ne pas l'oublier. Le mail rappellera les information nécessaire: lieu, date, heure, etc
 
 
 # Critères d'acceptation

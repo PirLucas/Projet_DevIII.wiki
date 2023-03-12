@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Dans l'onglet prise de rendez-vous, un visiteur peut voir le prix d'une séance de manière claire et rapide. Cela permet d'être facilement au courant des tarifs du service proposé.
 
 
 # Critères d'acceptation

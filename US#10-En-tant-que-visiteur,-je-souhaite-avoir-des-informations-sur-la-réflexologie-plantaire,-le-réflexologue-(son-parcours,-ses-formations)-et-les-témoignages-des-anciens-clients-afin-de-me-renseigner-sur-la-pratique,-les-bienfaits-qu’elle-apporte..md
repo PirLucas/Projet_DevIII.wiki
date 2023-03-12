@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Un visiteur du site a accès à un onglet d'information lui permettant de se renseigner sur le site et les services présentés. Cet onglet est constitué d'un teste d'information sur la réflexologie plantaire et une présentation de la réflexologue. Il y a également un espace ou s'afficheront les témoignages laissés par s'autres clients, ces témoignages peuvent s'actualiser.
 
 
 # Critères d'acceptation

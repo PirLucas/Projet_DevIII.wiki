@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Quand un témoignage est envoyé par un client, la gestionnaire en est informée et peut ensuite choisir de valider ou non le témoignage, le témoignage validé sera affiché sur la page, si refusé sera supprimé. Cela permet à la gestionnaire de s'assurer que son site demeure un endroit convivial.
 
 
 # Critères d'acceptation

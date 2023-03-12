@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Lorsqu'un client poste un nouveau témoignage, la gestionnaire reçoit un mail dans sa boite personnelle lui informant du nouveau témoignage. Le mail contiendra un lien vers le témoignage pour que la gestionnair puiss facilement acceder et valider celui-ci.
 
 
 # Critères d'acceptation

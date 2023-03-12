@@ -2,8 +2,9 @@
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+La gestionnaire a accès à un onglet "suivi", qui lui permettra de sélectionner un client afin de voir les détails de celui-ci. 
 
+Toutes ces infos sont stockées dans la base de donnée.
 
 # Critères d'acceptation
 

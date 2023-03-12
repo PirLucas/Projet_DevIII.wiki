@@ -1,10 +1,8 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+La gestionnaire du site peut à tout moment modifier le tarif affiché dans le menu prise de rendez-vous. Cela permettra d'adopter un tarif plus approprié à l'évolution de ses services.
 
 
 # Critères d'acceptation

@@ -10,7 +10,6 @@ Angular/vue/react
 Angular:
 
 Bien qu'Angular présente plus de possibilités a long terme, il demande un apprentissage bien plus intense que ses deux concurrents. Etant donné la limite de temps, ainsi que la charge de travail déjà importante pour toute l'équipe, Angular ne parait pas être le choix le plus adapté. Il est soutenu par Facebook, assurant donc une bonne durabilité et fiabilité.
-https://www.browserstack.com/guide/angular-vs-react-vs-vue#:~:text=A%20simple%20difference%20between%20these,Vue%20with%2018.97%25%20of%20developers.
 
 Vue:
 
@@ -33,3 +32,7 @@ React est assez similaire à vue, mais il utilise un type de langage syntaxique 
 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+
+## Biblio
+
+https://www.browserstack.com/guide/angular-vs-react-vs-vue#:~:text=A%20simple%20difference%20between%20these,Vue%20with%2018.97%25%20of%20developers.

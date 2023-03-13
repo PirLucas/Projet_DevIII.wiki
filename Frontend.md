@@ -14,6 +14,8 @@ geré par facebook -> continuellement updaté
 
 1. Justification du choix du framework JS
 
+Angular/vue/react
+
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code

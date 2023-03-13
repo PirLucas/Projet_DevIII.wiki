@@ -1,23 +1,22 @@
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
 
 1. Justification du choix du framework JS
 
-Angular vs vue vs react
+## Angular vs vue vs react
 
-Angular:
+### Angular:
 
 Bien qu'Angular présente plus de possibilités a long terme, il demande un apprentissage bien plus intense que ses deux concurrents. Etant donné la limite de temps, ainsi que la charge de travail déjà importante pour toute l'équipe, Angular ne parait pas être le choix le plus adapté.
 
 
 
-React:
+### React:
 
 React est facile a comprendre, a une communauté active et offre de bonnes performances. Il utilise également un type de langage syntaxique intéressant, le JSX, qui permet d'utiliser du js dans lu contenu HTML, ce qui est un plus, car toute l'équipe a d'avantages de compétence en javascript.
 
-Vue:
+### Vue:
 
 Vue est un framework léger, rapide à apprendre et avec une grande communauté. Il est donc assez similaire à React, mais est moins utilisé et n'a pas l'avantage de react qu'est le JSX.
 

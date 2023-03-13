@@ -23,6 +23,9 @@ Vue est un framework léger, rapide à apprendre et avec une grande communauté.
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
+
+Nous avons choisi bootstrap car c'est notamment un moyen facile de créer un site responsive
+
 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]

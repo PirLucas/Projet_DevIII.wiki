@@ -11,13 +11,15 @@ Angular:
 
 Bien qu'Angular présente plus de possibilités a long terme, il demande un apprentissage bien plus intense que ses deux concurrents. Etant donné la limite de temps, ainsi que la charge de travail déjà importante pour toute l'équipe, Angular ne parait pas être le choix le plus adapté.
 
-Vue:
 
-Vue est un framework léger, rapide à apprendre et avec une grande communauté
 
 React:
 
-React est assez similaire à vue, mais il utilise un type de langage syntaxique intéressant, le JSX, qui permet d'utiliser du js dans lu contenu HTML, ce qui est un plus, car toute l'équipe a d'avantages de compétence en javascript.
+React est facile a comprendre, a une communauté active et offre de bonnes performances. Il utilise également un type de langage syntaxique intéressant, le JSX, qui permet d'utiliser du js dans lu contenu HTML, ce qui est un plus, car toute l'équipe a d'avantages de compétence en javascript.
+
+Vue:
+
+Vue est un framework léger, rapide à apprendre et avec une grande communauté. Il est donc assez similaire à React, mais est moins utilisé et n'a pas l'avantage de react qu'est le JSX.
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
@@ -36,3 +38,5 @@ React est assez similaire à vue, mais il utilise un type de langage syntaxique 
 ## Biblio
 
 https://www.browserstack.com/guide/angular-vs-react-vs-vue#:~:text=A%20simple%20difference%20between%20these,Vue%20with%2018.97%25%20of%20developers.
+
+https://kinsta.com/fr/base-de-connaissances/qu-est-react-js/#avantages-et-inconvnients-de-react

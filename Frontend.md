@@ -9,7 +9,7 @@ Angular vs vue vs react
 
 Angular:
 
-Bien qu'Angular présente plus de possibilités a long terme, il demande un apprentissage bien plus intense que ses deux concurrents. Etant donné la limite de temps, ainsi que la charge de travail déjà importante pour toute l'équipe, Angular ne parait pas être le choix le plus adapté. Il est soutenu par Facebook, assurant donc une bonne durabilité et fiabilité.
+Bien qu'Angular présente plus de possibilités a long terme, il demande un apprentissage bien plus intense que ses deux concurrents. Etant donné la limite de temps, ainsi que la charge de travail déjà importante pour toute l'équipe, Angular ne parait pas être le choix le plus adapté.
 
 Vue:
 

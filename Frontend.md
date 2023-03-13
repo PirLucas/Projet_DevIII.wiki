@@ -5,7 +5,7 @@
 
 1. Justification du choix du framework JS
 
-Angular/vue/react
+Angular vs vue vs react
 
 Angular:
 

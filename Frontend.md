@@ -1,6 +1,15 @@
 
 # Frontend 
 
+
+single page application
+
+coherence js
+
+open source
+
+geré par facebook -> continuellement updaté
+
 **[Technologie(s) choisie(s)]**
 
 1. Justification du choix du framework JS

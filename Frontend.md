@@ -22,7 +22,7 @@ Vue est un framework léger, rapide à apprendre et avec une grande communauté.
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 
-Nous avons choisi bootstrap car c'est notamment un moyen facile de créer un site responsive
+Nous avons choisi bootstrap car c'est notamment un moyen simple de créer un site responsive. Le bootstrap est en effet pas le plus originale mais le  notre client ne nous demande pas imaginer un design révolutionnaire ou une identité spécifique, vu ses clients et les services proposés, il s'agit d'un site d'information et de prises de rendez-vous dans un cadre médicale. Le client nous demande un site classique simple d'utilisation. Nous pensons alors que bootstrap et ses designs reconnaissable peuvent être un gain de temps de programmation, mais rend aussi la navigation et l'utilisation du site intuitif, car la clientèle du client se trouvent généralement dans les tranches d'ages moyennes et du 3e age.
 
 ## 3. Organisation du code
 

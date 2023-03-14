@@ -4,7 +4,7 @@
 
 ##  1. Justification du choix du framework JS
 
-### ***Choix : REACT*** 
+### **Choix : REACT**
 
 ### React:
 

@@ -42,7 +42,10 @@ Nous avons choisi bootstrap car c'est notamment un moyen simple de créer un sit
 ## 4. Apparence
 
 ![Capture d’écran 2023-03-15 083528](https://user-images.githubusercontent.com/93075494/225238599-9da68f19-e355-4414-a2f0-13a0567c9959.png)
+- Maquette après 1er réunion avec client.
 
+![Capture d’écran 2023-03-15 083137](https://user-images.githubusercontent.com/93075494/225239094-a1944ee3-3071-4652-9f40-0a053fb1735e.png)
+- Page accueil.
 
 
 ## 5.  Fonctionnement

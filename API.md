@@ -4,11 +4,44 @@
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
 
+
+WIP:
+
+GET:
+acceuil
+information
+rendez-vous
+medias
+anamnèse
+temoignages
+calendrier
+
+post
+
+rendez-vous
+temoignage
+post media (admin)
+post anamnese
+post calendrier
+
+put
+anamnese
+
+
+delete
+temoignage
+media
+anamnese
+
+
+
+
+
 [ Pour rappel : 
 
 
 
-- Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées, choix de nommage, technologie utilisée… Les noms et conventions utilisés sont cohérents.
+- Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées (port 3000), choix de nommage(nomderoute.js), technologie utilisée… Les noms et conventions utilisés sont cohérents.
 - La documentation de l'API est accessible depuis le Wiki.  Elle est claire et bien organisée. 
 - "Pour chaque ressource, une section détaille : 
   - la description de la ressource

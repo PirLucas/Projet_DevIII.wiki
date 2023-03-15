@@ -26,6 +26,7 @@ post calendrier
 
 put
 anamnese
+media
 
 
 delete

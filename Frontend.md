@@ -54,6 +54,6 @@ Nous avons choisi bootstrap car c'est notamment un moyen simple de créer un sit
 
 https://www.browserstack.com/guide/angular-vs-react-vs-vue#:~:text=A%20simple%20difference%20between%20these,Vue%20with%2018.97%25%20of%20developers.
 
-[ChatGPT](https://chat.openai.com/chat) - Aide aux chois du framework frontend.
+[ChatGPT](https://chat.openai.com/chat) - Aide aux choix du framework frontend.
 
 https://kinsta.com/fr/base-de-connaissances/qu-est-react-js/#avantages-et-inconvnients-de-react

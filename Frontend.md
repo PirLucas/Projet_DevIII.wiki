@@ -41,7 +41,8 @@ Nous avons choisi bootstrap car c'est notamment un moyen simple de créer un sit
 
 ## 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![Capture d’écran 2023-03-15 083528](https://user-images.githubusercontent.com/93075494/225238599-9da68f19-e355-4414-a2f0-13a0567c9959.png)
+
 
 
 ## 5.  Fonctionnement
@@ -53,6 +54,6 @@ Nous avons choisi bootstrap car c'est notamment un moyen simple de créer un sit
 
 https://www.browserstack.com/guide/angular-vs-react-vs-vue#:~:text=A%20simple%20difference%20between%20these,Vue%20with%2018.97%25%20of%20developers.
 
-[ChatGPT](https://chat.openai.com/chat) - Aide aux choix du framework frontend.
+[ChatGPT](https://chat.openai.com/chat) - Aide aux chois du framework frontend.
 
 https://kinsta.com/fr/base-de-connaissances/qu-est-react-js/#avantages-et-inconvnients-de-react

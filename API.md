@@ -48,7 +48,7 @@ delete
 
 
 
-- Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées (port 3000), choix de nommage(nomderoute.js), technologie utilisée… Les noms et conventions utilisés sont cohérents.
+- Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées, choix de nommage(nomderoute.js), technologie utilisée… Les noms et conventions utilisés sont cohérents.
 - La documentation de l'API est accessible depuis le Wiki.  Elle est claire et bien organisée. 
 - "Pour chaque ressource, une section détaille : 
   - la description de la ressource

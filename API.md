@@ -13,7 +13,7 @@
 
 ### liste des endpoints
 
-* GET:
+GET:
 * acceuil
 * information
 * rendez-vous
@@ -22,7 +22,7 @@
 * temoignages
 * calendrier
 
-* post
+post
 
 * rendez-vous
 * temoignage
@@ -30,12 +30,12 @@
 * post anamnese
 * post calendrier
 
-* put
+put
 * anamnese
 * media
 
 
-* delete
+delete
 * temoignage
 * media
 * anamnese

@@ -14,10 +14,10 @@
 ### liste des endpoints
 
 GET:
-* acceuil
-* information
-* rendez-vous
-* medias
+* acceuil (page html)
+* information (page html)
+* rendez-vous (page html + acces db lecture)
+* medias (page html + acces db lecture)
 * anamnèse
 * temoignages
 * calendrier

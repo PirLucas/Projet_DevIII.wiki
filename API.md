@@ -7,36 +7,38 @@
 
 ### Ressources:
 
+* La DB
+* Les pages html
 
 
-WIP:
+### liste des endpoints
 
-GET:
-acceuil
-information
-rendez-vous
-medias
-anamnèse
-temoignages
-calendrier
+* GET:
+* acceuil
+* information
+* rendez-vous
+* medias
+* anamnèse
+* temoignages
+* calendrier
 
-post
+* post
 
-rendez-vous
-temoignage
-post media (admin)
-post anamnese
-post calendrier
+* rendez-vous
+* temoignage
+* post media (admin)
+* post anamnese
+* post calendrier
 
-put
-anamnese
-media
+* put
+* anamnese
+* media
 
 
-delete
-temoignage
-media
-anamnese
+* delete
+* temoignage
+* media
+* anamnese
 
 
 

@@ -18,9 +18,9 @@ GET:
 * information (page html)
 * rendez-vous (page html + acces db lecture)
 * medias (page html + acces db lecture)
-* anamnèse
-* temoignages
-* calendrier
+* anamnèse (page html + acces db lecture)
+* temoignages (page html + acces db lecture)
+* calendrier (page html + acces db lecture)
 
 post
 

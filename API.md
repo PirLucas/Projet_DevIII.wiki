@@ -28,16 +28,16 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
 ### liste des endpoints
 
 GET:
-* /rendez-vous/:clientId
+* /rendez-vous/{clientId}
   * récuppere les information sur les rendez-vous d'un client
   * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
-* /rendez-vous/:rdvDate
+* /rendez-vous/{rdvDate}
   * récuppere les information sur les rendez-vous d'une date
   * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
-* /medias/:mediaId
+* /medias/{mediaId}
   * récuppere le contenu d'un média
   * => [ {media: BLOB})
-* /anamnèse/:clientId
+* /anamnèse/{clientId}
   * récuppere le contenu de l'anamnese (le suivi) d'un client
   * => [ { clientNom: str, clientPrénom: str, anamnèseContenu: longstr})
 * temoignages/:temoignageId
@@ -60,14 +60,14 @@ post
 put
 * anamnese/{clientId, anamneseId}
   * modifie l'anamnese d'un client
-* media/:médiaId
+* media/{médiaId}
   * modifie un média
 
 
 delete
 * temoignage/{temoignageId}
   * supprime un témoignage
-* media{médiaId}
+* media/{médiaId}
   * supprime un média
 * anamnese/{anamneseId}
   * supprime une anamnese

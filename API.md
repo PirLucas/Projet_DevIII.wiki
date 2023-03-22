@@ -8,7 +8,9 @@
 ### Ressources:
 
 * La DB
-* Les pages html
+   * rendez-vous
+   * clients
+   * médias
 
 
 ### liste des endpoints

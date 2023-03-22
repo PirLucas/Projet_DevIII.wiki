@@ -46,20 +46,30 @@ GET:
 post
 
 * rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
+  * ajoute un rendez vous, et si c'est le premier rendez vous du client, ajoute le client
 * client/{clientNom, clientPrénom}
+  * ajoute le client
 * temoignage/{clientNom, clientPrénom}
+  * ajoute un temoignage
 * post media (admin)
+  * ajoute un média
 * post anamnese/{clientNom, clientPrénom}
+  * ajoute une anamnese
 
 put
-* anamnese
+* anamnese/{clientId, anamneseId}
+  * modifie l'anamnese d'un client
 * media/:médiaId
+  * modifie un média
 
 
 delete
-* temoignage
-* media
-* anamnese
+* temoignage/{temoignageId}
+  * supprime un témoignage
+* media{médiaId}
+  * supprime un média
+* anamnese/{anamneseId}
+  * supprime une anamnese
 
 
 

@@ -20,17 +20,16 @@
 ### liste des endpoints
 
 GET:
-* acceuil (page html)
-* information (page html)
-* rendez-vous (page html + acces db lecture)
-* medias (page html + acces db lecture)
-* anamnèse (page html + acces db lecture)
-* temoignages (page html + acces db lecture)
-* calendrier (page html + acces db lecture)
+* rendez-vous/:clientId
+* rendez-vous/:rdvDate
+* medias/:mediaId
+* anamnèse
+* temoignages
 
 post
 
-* rendez-vous
+* rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
+* client/{clientNom, clientPrénom}
 * temoignage
 * post media (admin)
 * post anamnese

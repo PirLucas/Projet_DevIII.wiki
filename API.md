@@ -24,20 +24,19 @@ GET:
 * rendez-vous/:rdvDate
 * medias/:mediaId
 * anamnèse
-* temoignages
+* temoignages/:temoignageId
 
 post
 
 * rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
 * client/{clientNom, clientPrénom}
-* temoignage
+* temoignage/{clientNom, clientPrénom}
 * post media (admin)
-* post anamnese
-* post calendrier
+* post anamnese/{clientNom, clientPrénom}
 
 put
 * anamnese
-* media
+* media/:médiaId
 
 
 delete

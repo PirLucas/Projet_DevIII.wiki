@@ -14,6 +14,8 @@
    * rdvHeure
    * rdvLieu
 
+=>obtenus lors de l'affichage d'un rendez-vous avec "GET /rendezVous/:clientId"
+
 
 ### liste des endpoints
 

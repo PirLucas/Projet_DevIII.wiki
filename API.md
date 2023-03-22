@@ -25,9 +25,6 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
    * contenuMedia
 
 
-=>obtenus lors de l'affichage d'un rendez-vous avec "GET /rendezVous/:clientId"
-
-
 ### liste des endpoints
 
 GET:

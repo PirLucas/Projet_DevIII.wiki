@@ -1,6 +1,13 @@
 # API
 
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+## Choix de conception
+
+Les routes seront nommées suivant la ressource qu'elles concernent (rendez-vous, client, etc...)
+
+Nous essayeront d'utiliser swagger pour gérer les endpoints.
+
+les méthodes du framework react représentent la partie frontend de l'api, la gestion des routes et des échanges avec la DB se font avec node.js/express.
+
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
 
@@ -20,11 +27,21 @@
 ### liste des endpoints
 
 GET:
-* rendez-vous/:clientId
-* rendez-vous/:rdvDate
-* medias/:mediaId
-* anamnèse
+* /rendez-vous/:clientId
+  * récuppere les information sur les rendez-vous d'un client
+  * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
+* /rendez-vous/:rdvDate
+  * récuppere les information sur les rendez-vous d'une date
+  * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
+* /medias/:mediaId
+  * récuppere le contenu d'un média
+  * => [ {media: BLOB})
+* /anamnèse/:clientId
+  * récuppere le contenu de l'anamnese (le suivi) d'un client
+  * => [ { clientNom: str, clientPrénom: str, anamnèseContenu: longstr})
 * temoignages/:temoignageId
+  * récuppere le contenu d'un témoignage
+  * => [ {contenuTemoignage: longStr })
 
 post
 

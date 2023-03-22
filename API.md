@@ -20,6 +20,10 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
    * rdvDate
    * rdvHeure
    * rdvLieu
+   * contenuTemoignage
+   * contenuAnamnèse
+   * contenuMedia
+
 
 =>obtenus lors de l'affichage d'un rendez-vous avec "GET /rendezVous/:clientId"
 

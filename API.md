@@ -8,9 +8,11 @@
 ### Ressources:
 
 * La DB
-   * rendez-vous
-   * clients
-   * médias
+   * clientNom
+   * clientPrénom
+   * rdvDate
+   * rdvHeure
+   * rdvLieu
 
 
 ### liste des endpoints

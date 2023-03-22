@@ -9,7 +9,7 @@ Nous essayeront d'utiliser swagger pour gérer les endpoints.
 les méthodes du framework react représentent la partie frontend de l'api, la gestion des routes et des échanges avec la DB se font avec node.js/express.
 
 
-[Lien vers la liste des endpoints documentés]https://github.com/PirLucas/Projet_DevIII/wiki/API#liste-des-endpoints
+[Lien vers la liste des endpoints documentés](https://github.com/PirLucas/Projet_DevIII/wiki/API#liste-des-endpoints)
 
 
 ### Ressources:

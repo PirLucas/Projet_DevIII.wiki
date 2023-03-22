@@ -4,8 +4,6 @@
 
 Les routes seront nommées suivant la ressource qu'elles concernent (rendez-vous, client, etc...)
 
-Nous essayeront d'utiliser swagger pour gérer les endpoints.
-
 les méthodes du framework react représentent la partie frontend de l'api, la gestion des routes et des échanges avec la DB se font avec node.js/express.
 
 

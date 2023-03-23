@@ -27,6 +27,9 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
 
 ### liste des endpoints
 
+=> regrouper par routes, puis chaque action
+
+
 **GET:**
 
 * /rendez-vous/{clientId}

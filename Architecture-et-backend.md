@@ -101,6 +101,7 @@ Lorsqu'il s'agit de choisir entre MariaDB et MySQL, il n'y a pas de grande diff√
 
 2. Diagrammes
 
-![image](https://user-images.githubusercontent.com/16897042/223870582-626777b2-0667-43ac-ac91-445c84815f88.png)
+![image](https://user-images.githubusercontent.com/93054207/231791557-deb0de6f-8023-436f-b477-c3b52713a212.png)
+
 
 [Texte expliquant les diagrammes et justifiant les choix de conception]

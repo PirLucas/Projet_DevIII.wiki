@@ -29,7 +29,7 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
 
 https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-4c73-91b6-43cedb961dee/overview
 
-=> regrouper par routes, puis chaque action
+
 
 
 * GET anamneses?clientID
@@ -43,6 +43,9 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
   * supprime une anamnese
 
 
+
+
+
 * GET /medias/{mediaId}
   * récuppere le contenu d'un média
   * => [ {media: BLOB})
@@ -54,6 +57,9 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
   * supprime un média
 
 
+
+
+
 * GET rendez-vous/{clientId}
   * récuppere les information sur les rendez-vous d'un client
   * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
@@ -62,6 +68,9 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
   * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
 * POST rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
   * ajoute un rendez vous, et si c'est le premier rendez vous du client, ajoute le client
+
+
+
 
 
 * GET temoignages/:temoignageId

@@ -11,7 +11,7 @@ La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans
 * Le calendrier se présente au format classique de cases
 * On peut choisir la semaine/le mois affiché
 * Le calendrier se met à jour automatiquement à partir de la base de donnée
-* Les rendez-vous s'affichent sous la forme "heure/lieu de rdv/nom client"
+* Les rendez-vous s'affichent dans la case correspondante sous la forme "heure/lieu de rdv/nom client"
 
 ## Validations fonctionnelles spécifiques à la US
 

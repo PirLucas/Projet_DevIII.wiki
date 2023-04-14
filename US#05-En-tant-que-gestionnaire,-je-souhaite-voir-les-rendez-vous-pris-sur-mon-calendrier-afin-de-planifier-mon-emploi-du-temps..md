@@ -50,7 +50,9 @@ L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il e
 
 Endpoints utilisés:
 
-GET rdv
+GET rdv en fonction de la date
+
+retourne la date, l'heure, les noms et prénoms du client et le lieu de rdv
 
 ## Librairies
 

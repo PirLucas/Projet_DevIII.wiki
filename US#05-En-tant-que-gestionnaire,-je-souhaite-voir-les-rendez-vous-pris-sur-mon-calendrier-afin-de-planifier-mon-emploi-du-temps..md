@@ -42,7 +42,7 @@ L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il e
 
 
 * La base de donnée doit être fonctionnelle et comporter les tables rendez-vous et clients
-* Le lien entre code node.js et base de donnée doit être fonctionnel
+* Les endpoints entre le frontend et la base de donnée doivent être fonctionnels
 * Le site doit déjà avoir un menu principal afin de pouvoir y mettre l'onglet
 * La gestionnaire du site doit pouvoir s'identifier
 

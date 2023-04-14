@@ -48,7 +48,9 @@ L'onglet calendrier est disponible uniquement pour la gestionnaire du site. Il e
 
 ## Utilisation de l'API
 
-difficile à dire pour le moment
+Endpoints utilisés:
+
+GET rdv
 
 ## Librairies
 

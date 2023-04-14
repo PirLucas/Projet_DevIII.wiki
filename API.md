@@ -30,7 +30,7 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
 https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-4c73-91b6-43cedb961dee/overview
 
 
-
+anamneses
 
 * GET anamneses?clientID
   * récuppere le contenu de l'anamnese (le suivi) d'un client
@@ -43,7 +43,7 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
   * supprime une anamnese
 
 
-
+medias
 
 
 * GET /medias/{mediaId}
@@ -58,7 +58,7 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
 
 
 
-
+rendez-vous
 
 * GET rendez-vous/{clientId}
   * récuppere les information sur les rendez-vous d'un client
@@ -70,7 +70,7 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
   * ajoute un rendez vous, et si c'est le premier rendez vous du client, ajoute le client
 
 
-
+temoignages
 
 
 * GET temoignages/:temoignageId

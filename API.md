@@ -32,7 +32,27 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
 => regrouper par routes, puis chaque action
 
 
-**GET:**
+*GET anamneses?clientID
+  * récuppere le contenu de l'anamnese (le suivi) d'un client
+  * => [ { clientNom: str, clientPrénom: str, anamnèseContenu: longstr})
+*POST anamnese/{clientNom, clientPrénom}
+  * ajoute une anamnese
+*PUT anamnese/{clientId, anamneseId}
+  * modifie l'anamnese d'un client
+*DELETE anamnese/{anamneseId}
+  * supprime une anamnese
+
+
+*GET /medias/{mediaId}
+  * récuppere le contenu d'un média
+  * => [ {media: BLOB})
+*POST media (admin)
+  * ajoute un média
+*PUT media/{médiaId}
+  * modifie un média
+*DELETE media/{médiaId}
+  * supprime un média
+
 
 * /rendez-vous/{clientId}
   * récuppere les information sur les rendez-vous d'un client
@@ -40,45 +60,17 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
 * /rendez-vous/{rdvDate}
   * récuppere les information sur les rendez-vous d'une date
   * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
-* /medias/{mediaId}
-  * récuppere le contenu d'un média
-  * => [ {media: BLOB})
-* /anamnèse/{clientId}
-  * récuppere le contenu de l'anamnese (le suivi) d'un client
-  * => [ { clientNom: str, clientPrénom: str, anamnèseContenu: longstr})
+* rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
+  * ajoute un rendez vous, et si c'est le premier rendez vous du client, ajoute le client
+
+
 * temoignages/:temoignageId
   * récuppere le contenu d'un témoignage
   * => [ {contenuTemoignage: longStr })
-
-**POST:**
-
-* rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
-  * ajoute un rendez vous, et si c'est le premier rendez vous du client, ajoute le client
-* client/{clientNom, clientPrénom}
-  * ajoute le client
 * temoignage/{clientNom, clientPrénom}
   * ajoute un temoignage
-* post media (admin)
-  * ajoute un média
-* post anamnese/{clientNom, clientPrénom}
-  * ajoute une anamnese
-
-**PUT:**
-
-* anamnese/{clientId, anamneseId}
-  * modifie l'anamnese d'un client
-* media/{médiaId}
-  * modifie un média
-
-
-**DELETE:**
-
 * temoignage/{temoignageId}
   * supprime un témoignage
-* media/{médiaId}
-  * supprime un média
-* anamnese/{anamneseId}
-  * supprime une anamnese
 
 
 

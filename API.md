@@ -15,14 +15,6 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
 ### Ressources:
 
 * La DB
-   * clientNom
-   * clientPrénom
-   * rdvDate
-   * rdvHeure
-   * rdvLieu
-   * contenuTemoignage
-   * contenuAnamnèse
-   * contenuMedia
 
 
 ### liste des endpoints

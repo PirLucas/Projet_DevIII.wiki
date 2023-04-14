@@ -32,44 +32,44 @@ https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-
 => regrouper par routes, puis chaque action
 
 
-*GET anamneses?clientID
+* GET anamneses?clientID
   * récuppere le contenu de l'anamnese (le suivi) d'un client
   * => [ { clientNom: str, clientPrénom: str, anamnèseContenu: longstr})
-*POST anamnese/{clientNom, clientPrénom}
+* POST anamnese/{clientNom, clientPrénom}
   * ajoute une anamnese
-*PUT anamnese/{clientId, anamneseId}
+* PUT anamnese/{clientId, anamneseId}
   * modifie l'anamnese d'un client
-*DELETE anamnese/{anamneseId}
+* DELETE anamnese/{anamneseId}
   * supprime une anamnese
 
 
-*GET /medias/{mediaId}
+* GET /medias/{mediaId}
   * récuppere le contenu d'un média
   * => [ {media: BLOB})
-*POST media (admin)
+* POST media (admin)
   * ajoute un média
-*PUT media/{médiaId}
+* PUT media/{médiaId}
   * modifie un média
-*DELETE media/{médiaId}
+* DELETE media/{médiaId}
   * supprime un média
 
 
-* /rendez-vous/{clientId}
+* GET rendez-vous/{clientId}
   * récuppere les information sur les rendez-vous d'un client
   * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
-* /rendez-vous/{rdvDate}
+* GET rendez-vous/{rdvDate}
   * récuppere les information sur les rendez-vous d'une date
   * => [ { clientNom: str, clientPrénom: str, rdvDate: date, ... })
-* rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
+* POST rendez-vous/{clientNom, clientPrénom, rdvDate, rdvLieu, rdvHeure}
   * ajoute un rendez vous, et si c'est le premier rendez vous du client, ajoute le client
 
 
-* temoignages/:temoignageId
+* GET temoignages/:temoignageId
   * récuppere le contenu d'un témoignage
   * => [ {contenuTemoignage: longStr })
-* temoignage/{clientNom, clientPrénom}
+* POST temoignage/{clientNom, clientPrénom}
   * ajoute un temoignage
-* temoignage/{temoignageId}
+* DELETE temoignage/{temoignageId}
   * supprime un témoignage
 
 

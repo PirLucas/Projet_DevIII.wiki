@@ -22,7 +22,7 @@ La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans
 
 ## Validations génériques
 
-A déterminer lors d'une prochaine réunion
+Le client à testé et validé la US
 
 
 # Apparence / Layout

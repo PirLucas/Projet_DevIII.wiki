@@ -25,17 +25,13 @@ Par exemple :
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
-
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
-* Le client a testé lui-même la US et l'a validée
-* Au moins un autre développeur a fait une "review de code"
-* Le code de la US est déployé sur la branche production
-* La documentation de la US est réalisée
-* ... ]
+- Vérifier que la page contient tous les champs obligatoire.
+- Vérifier que la présentation est conviviale et facile à comprendre.
+- Vérifier que la page est responsive et qu'il fonctionne sur différents tailles d'écran
+- Vérifier que les entrées de l'utilisateurs son valides et affiche des messages d'erreur appropriés.
+- Vérifier que les informations transmet correctement les données au backend ou à l'API.
+- Vérifier que les données sont correctement stockées dans la base de données.
+- Vérifier que les données peuvent être récupérées et affichées correctement en cas de besoin.
 
 
 # Apparence / Layout

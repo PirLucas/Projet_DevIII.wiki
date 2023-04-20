@@ -2,6 +2,8 @@
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
 
+Discord
+
 # Ambiance dans le groupe
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
@@ -12,17 +14,27 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
+chacun sa branche 
+
 ## Gestionnaire de tâches
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
+pas utilisé
+
 ## Gestionnaire de temps
 
+clockify
+
 ## Outils de communication et de partage
+
+Discrod/github
 
 ## Outils de développement
 
 _[IDE, extensions, test, etc...]_
+
+webstorm, bootstrap studio
 
 ## Autres outils
 

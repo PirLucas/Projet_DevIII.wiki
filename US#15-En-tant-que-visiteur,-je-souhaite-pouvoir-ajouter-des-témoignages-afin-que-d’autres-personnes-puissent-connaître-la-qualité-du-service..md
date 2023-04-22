@@ -11,24 +11,24 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 
 ## Validations fonctionnelles spécifiques à la US
 
-. Lorsque l'utilisateur rempli le formulaire et appuie sur le bouton "noter", une phrase lui parvient le renseignant sur la réussite ou non de l'envoi du témoignage.
-. Le gestionnaire reçois bien un mail pour valider le témoignage.
-. Le gestionnaire peut valider les témoignages sur sa page gestionnaire.
-. Les derniers témoignages sont afficher autour du formulaire de témoignage.
+- Lorsque l'utilisateur rempli le formulaire et appuie sur le bouton "noter", une phrase lui parvient le renseignant sur la réussite ou non de l'envoi du témoignage.
+- Le gestionnaire reçois bien un mail pour valider le témoignage.
+- Le gestionnaire peut valider les témoignages sur sa page gestionnaire.
+- Les derniers témoignages sont afficher autour du formulaire de témoignage.
 
 ## Validations génériques
 
-Le client à testé et validé l'US.
-La US est couverte par des tests unitaire, et ils passent tous.
-Le code de la US est déployé sur la branche principale.
+- Le client à testé et validé l'US.
+- La US est couverte par des tests unitaire, et ils passent tous.
+- Le code de la US est déployé sur la branche principale.
 
 # Apparence / Layout
 
 ## Emplacement
 
-Le formulaire se trouve directement sur la page d'accueil.
-Quelques des derniers témoignages s'affiche autour du formulaire (position peut changer, a voir sur le moment laquelle est favori du client)
-Un onglet validation des témoignages depuis la vue gestionnaire.
+- Le formulaire se trouve directement sur la page d'accueil.
+- Quelques des derniers témoignages s'affiche autour du formulaire (position peut changer, a voir sur le moment laquelle est favori du client)
+- Un onglet validation des témoignages depuis la vue gestionnaire.
 
 ## Maquettes
 
@@ -38,10 +38,10 @@ Un onglet validation des témoignages depuis la vue gestionnaire.
 
 ## Prérequis
 
-. La base de donnée doit être fonctionnelle et comporter les tables témoignages et clients.
-. Les endpoints entre le frontend et la base de donnée doivent être fonctionnels.
-. La page d'accueil doit avoir son layout principale fait pour pouvoir bien intégrer le formulaire.
-. La page de vue gestionnaire doit aussi avoir son squelette fait pour intégrer l'onglet de validation.
+- La base de donnée doit être fonctionnelle et comporter les tables témoignages et clients.
+- Les endpoints entre le frontend et la base de donnée doivent être fonctionnels.
+- La page d'accueil doit avoir son layout principale fait pour pouvoir bien intégrer le formulaire.
+- La page de vue gestionnaire doit aussi avoir son squelette fait pour intégrer l'onglet de validation.
 
 ## Utilisation de l'API
 
@@ -53,18 +53,18 @@ Un onglet validation des témoignages depuis la vue gestionnaire.
 
 ## Impact sur la DB
 
-. Utilisation en lecture sur les tables clients et potentiellement RDV pour vérifier que l'utilisateurs voulant faire un témoignage a déjà pris un rdv.
-. Utilisation en lecture et écriture dans la table témoignages pour y stocker le témoignage en question si il est validé et les lire pour en afficher sur la page d'accueil.
+- Utilisation en lecture sur les tables clients et potentiellement RDV pour vérifier que l'utilisateurs voulant faire un témoignage a déjà pris un rdv.
+- Utilisation en lecture et écriture dans la table témoignages pour y stocker le témoignage en question si il est validé et les lire pour en afficher sur la page d'accueil.
 
 # Découpage en tâches
 
-. Crée le formulaire et la note en pied (frontend)
-. Crée l'onglet de validation sur la vue gestionnaire (frontend)
-. Crée le code pour envoyer les informations du questionnaire vers la db (API)
-. Crée le système pour envoyé un mail au gestionnaire disant que des témoignages sont à valider (backend ?)
-. Un phrase sur le résultat de l'envoi du témoignage est afficher pour l'utilisateur, si envoyé pour validation ou refuser (frontend)
-. Crée le code pour que le gestionnaire puisse valider les témoignages dans l'onglet de validation des témoignages (frontend)
-. Faire que les derniers témoignages validés s'affiche autour du formulaire (frontend)
-. Crée des tests en fonction
+- Crée le formulaire et la note en pied (frontend)
+- Crée l'onglet de validation sur la vue gestionnaire (frontend)
+- Crée le code pour envoyer les informations du questionnaire vers la db (API)
+- Crée le système pour envoyé un mail au gestionnaire disant que des témoignages sont à valider (backend ?)
+- Un phrase sur le résultat de l'envoi du témoignage est afficher pour l'utilisateur, si envoyé pour validation ou refuser (frontend)
+- Crée le code pour que le gestionnaire puisse valider les témoignages dans l'onglet de validation des témoignages (frontend)
+- Faire que les derniers témoignages validés s'affiche autour du formulaire (frontend)
+- Crée des tests en fonction
 
 (je ne serrait pas noter l'approximasion en heure car manque d'expérience similaire)

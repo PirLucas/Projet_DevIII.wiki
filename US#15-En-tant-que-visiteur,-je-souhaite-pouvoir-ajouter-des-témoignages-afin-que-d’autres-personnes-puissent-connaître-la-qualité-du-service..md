@@ -57,7 +57,6 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 
 - Crée le formulaire et la note en pied (frontend)
 - Crée le code pour envoyer les informations du questionnaire vers la db (API)
-- Crée le système pour envoyé un mail au gestionnaire disant que des témoignages sont à valider (backend ?)
 - Un phrase sur le résultat de l'envoi du témoignage est afficher pour l'utilisateur, si envoyé pour validation ou refuser (frontend)
 - Crée des tests en fonction
 

@@ -22,7 +22,7 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 ## Emplacement
 
 - Le formulaire se trouve directement sur la page d'accueil.
-- Quelques des derniers témoignages s'affiche autour du formulaire (position peut changer, a voir sur le moment laquelle est favori du client)
+
 
 ## Maquettes
 

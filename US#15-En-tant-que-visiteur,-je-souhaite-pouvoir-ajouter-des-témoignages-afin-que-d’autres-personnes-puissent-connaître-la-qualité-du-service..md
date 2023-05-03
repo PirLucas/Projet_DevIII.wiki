@@ -10,8 +10,6 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 ## Validations fonctionnelles spécifiques à la US
 
 - Lorsque l'utilisateur rempli le formulaire et appuie sur le bouton "noter", une phrase lui parvient le renseignant sur la réussite ou non de l'envoi du témoignage.
-- Le gestionnaire reçois bien un mail pour valider le témoignage.
-- Les derniers témoignages sont afficher autour du formulaire de témoignage.
 
 ## Validations génériques
 

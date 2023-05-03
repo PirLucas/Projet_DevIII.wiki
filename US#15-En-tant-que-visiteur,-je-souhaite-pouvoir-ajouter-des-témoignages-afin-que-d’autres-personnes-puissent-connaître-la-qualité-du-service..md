@@ -6,7 +6,6 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 
 - Un visiteur peut laisser un témoignage et une note sous forme de pied via un formulaire. 
 - Une phrase informe le visiteur si le témoignage à été envoyé pour validation par le gestionnaire ou si il n'est par connu de notre base de donnée.
-- Quelques des derniers témoignages sont affichés de façon anonyme autour du formulaire.
 
 ## Validations fonctionnelles spécifiques à la US
 

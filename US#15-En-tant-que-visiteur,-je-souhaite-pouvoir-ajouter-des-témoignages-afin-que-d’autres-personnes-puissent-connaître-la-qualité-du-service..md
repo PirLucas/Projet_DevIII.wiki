@@ -22,6 +22,7 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 ## Emplacement
 
 - Le formulaire se trouve directement sur la page d'accueil.
+-Le formulaire se trouve au dessus du pied de page
 
 
 ## Maquettes
@@ -39,7 +40,9 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+POST /temoignages?clientMail
+
+    body = contenu du formulaire
 
 ## Librairies
 
@@ -52,9 +55,9 @@ Les visiteurs qui on eu une séance peuvent rédiger un témoignage et laisser u
 
 # Découpage en tâches
 
-- Crée le formulaire et la note en pied (frontend)
-- Crée le code pour envoyer les informations du questionnaire vers la db (API)
-- Un phrase sur le résultat de l'envoi du témoignage est afficher pour l'utilisateur, si envoyé pour validation ou refuser (frontend)
-- Crée des tests en fonction
+- Créer le formulaire et la note en pied 
+- Créer le code pour envoyer les informations du questionnaire vers la db 
+- Un phrase sur le résultat de l'envoi du témoignage est affichée pour l'utilisateur, si envoyé pour validation ou refusé
+- Créer des tests en fonction
 
 (je ne serrait pas noter l'approximasion en heure car manque d'expérience similaire)

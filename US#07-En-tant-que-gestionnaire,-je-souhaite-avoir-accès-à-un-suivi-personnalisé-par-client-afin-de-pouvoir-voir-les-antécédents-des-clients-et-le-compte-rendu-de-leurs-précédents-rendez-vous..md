@@ -64,8 +64,7 @@ Par ex :
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
-
+- faire la page de suivi
+- menu pour choisir un client dont on veut voir le suivi
+- le suivi s'affiche a l'écran
 + Estimation du temps de réalisation

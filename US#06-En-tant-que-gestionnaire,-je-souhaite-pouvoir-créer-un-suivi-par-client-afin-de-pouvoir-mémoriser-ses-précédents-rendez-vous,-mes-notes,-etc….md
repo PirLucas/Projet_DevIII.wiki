@@ -64,8 +64,9 @@ Par ex :
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- creer une page suivi
+- ajouter un bouton "creer un suivi"
+- menu deroulant/recherche du client en question
+- faire que l'entrée du suivi arrive dans la db
 
 + Estimation du temps de réalisation

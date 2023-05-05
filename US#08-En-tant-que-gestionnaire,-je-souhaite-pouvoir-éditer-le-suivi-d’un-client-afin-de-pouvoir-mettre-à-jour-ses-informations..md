@@ -63,8 +63,9 @@ Par ex :
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- faire l'us 7
+- apres affichage d'un suivi, ajouter un bouton "editer" qui permet de modifier
+- apres validation, le suivi est mis a jour dans la db
+
 
 + Estimation du temps de réalisation

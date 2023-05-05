@@ -63,8 +63,8 @@ Par ex :
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- creer la page informations
+- y faire apparaitre les temoignages
+- y ajouter le texte de la cliente
 
 + Estimation du temps de réalisation

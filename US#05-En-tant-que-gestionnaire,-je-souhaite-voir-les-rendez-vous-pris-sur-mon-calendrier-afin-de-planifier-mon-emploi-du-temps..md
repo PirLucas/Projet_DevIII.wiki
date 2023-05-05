@@ -6,8 +6,8 @@ La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans
 
 # Critères d'acceptation
 
-* Il y a un onglet calendrier
-* L'onglet calendrier est accessible uniquement par le gestionnaire
+* ~~Il y a un onglet calendrier~~
+* ~~L'onglet calendrier est accessible uniquement par le gestionnaire~~
 * Le calendrier se présente au format classique de cases
 * On peut choisir la semaine/le mois affiché
 * ~~Le calendrier se met à jour automatiquement à partir de la base de donnée~~
@@ -15,7 +15,7 @@ La gestionnaire du site a accès à un onglet calendrier qui ira rechercher dans
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Le bouton "calendrier" du menu modifie le contenu de la page pour afficher le calendrier
+* ~~ Le bouton "calendrier" du menu modifie le contenu de la page pour afficher le calendrier~~
 * Le menu de choix de semaine/mois modifie le contenu du calendrier pour correspondre à la fourchette de temps choisie
 
 

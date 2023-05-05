@@ -63,8 +63,8 @@ Par ex :
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- faire l'us 7
+- apres affichage du suivi, ajouter un bouton "supprimer" qui supprime le temoignage de la db
+- le bouton doit faire une demande de validation
 
 + Estimation du temps de réalisation

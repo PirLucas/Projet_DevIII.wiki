@@ -2,6 +2,8 @@
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+Nous nous focaliserons sur les tests end2end, car ils permettent de tester tout le projet
+
 ## Tests unitaires : Bilan
 
 [A indiquer : 

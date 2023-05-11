@@ -1,7 +1,10 @@
 # Déploiement
 ## Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Recherches pour ovh
+
+- Possible de mettre un serveur node.js et un serveur react.js en même temps?
+- Possible de facilement donner un nom de domaine?
 
 ## Technique de déploiement
 

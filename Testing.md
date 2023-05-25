@@ -1,10 +1,18 @@
 # Présentation globale des tests
 
+
+Chaque étudiant à effectué des tests unitaires sur son US perso. Ces tests sont réalisés avec le module tests de node js.
+Un test d'integration pour tester un endpoint est réalisé avec Postman.
+Un test end-to-end est prévu.
+
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
-Nous nous focaliserons sur les tests end2end, car ils permettent de tester tout le projet
 
 ## Tests unitaires : Bilan
+
+2 Tests unitaires on étés réalisés pour l'US #15.
+
+
 
 [A indiquer : 
 - le nombre de test, 
@@ -18,7 +26,9 @@ Nous nous focaliserons sur les tests end2end, car ils permettent de tester tout 
 
 ## Tests d'intégration : Bilan 
 
-[Idem]
+Un test d'intégration a été réaliser avec postman:
+
+
 
 
 ## Tests end-to-end : Bilan 
@@ -27,13 +37,25 @@ Nous nous focaliserons sur les tests end2end, car ils permettent de tester tout 
 
 ## Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+Il est indéniable que la validation du projet est faible, un minimum de tests a été réalisé afin d'expérimenter chaque type de tests et de satisfaire les consignes. Nous nous sommes concentrer sur la réalisation des fonctionnalités absolument nécessaire à la validation du site.
 
 # Tests individuels
 
-## Etudiant 1
+## Etudiant 1 LUCAS PIRONET
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+
+
+Unit
+Ce sont des tests assez direct, vérifiant le bon affichage du component.
+
+Un test vérifie qu'il est bien possible d'écrire dans le champ texte
+Un test vérifie que les témoingages apparaissent bien en se basant sur la base de donnée
+
+integration
+
+Celui-ci teste les enpoints "POST temoignage" et "GET temoignage"
+Il envoie un témoignage et vérifie si celui-ci est bien arrivé dans la base de donnée.
 
 _[Lien vers le code de test produit par l'étudiant]_
 
@@ -43,5 +65,5 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 
 ## Etudiant 3
 
-## Etudiant 4
+
 

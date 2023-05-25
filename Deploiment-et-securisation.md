@@ -1,14 +1,13 @@
 # Déploiement
 ## Choix du serveur d'hébergement
 
-Recherches pour ovh
+Machine Virtuelle Microsoft Azure
 
-- Possible de mettre un serveur node.js et un serveur react.js en même temps?
-- Possible de facilement donner un nom de domaine?
+Par soucis de facilité d'implémentation, la machine virtuelle utilisée dans le cadre du cours d'administration II sera utilisée 
 
 ## Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+Le serveur frontend sera déployé grace à un serveur nginx, le backend et la db tournent directement sur la machine
 
 # Sécurisation 
 ## Analyse de la sécurité
@@ -20,6 +19,8 @@ Recherches pour ovh
 - la DB
 - et le serveur. ]
 
+L'accès aux fonctionnalités administrateur
+
 ### Risques
 
 [Pour chaque élément, indiquez : 
@@ -28,6 +29,8 @@ Recherches pour ovh
   - et quel impact de l'attaque qui résulterait de cette menace.  
 
 Classez ces menaces en fonction du risque.]
+
+modifications du contenu de la db
 
 ### Contre-mesures
 

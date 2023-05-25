@@ -7,7 +7,8 @@ Par soucis de facilité d'implémentation, la machine virtuelle utilisée dans l
 
 ## Technique de déploiement
 
-Le serveur frontend sera déployé grace à un serveur nginx, le backend et la db tournent directement sur la machine
+Le serveur frontend sera déployé grace à un serveur nginx, le backend et la db tournent directement sur la machine.
+Le frontent tourne sur le port 3001 de la machine, le backend tourne sur le port 3000
 
 # Sécurisation 
 ## Analyse de la sécurité
@@ -30,9 +31,37 @@ L'accès aux fonctionnalités administrateur
 
 Classez ces menaces en fonction du risque.]
 
-modifications du contenu de la db
+risques sur le code:
+
+- Acces à certaines variables
+- Modification du code en se connectant au serveur
+
+risques sur la DB:
+- modifications du contenu de la db
+- Requetes excessives
+
+risques sur le serveur
+- Connection non-autorisée 
+
+Risques sur le site
+- Acces non-autorisé aux fonctionnalités administrateur
 
 ### Contre-mesures
+
+
+risques sur le code:
+
+- Acces à certaines variables : Assurer qu'aucune variable n'est accessible depuis la console
+
+risques sur la DB:
+- modifications du contenu de la db: Assurer qu'aucun acces non-autorisé à la db n'est possible, éviter les injections SQL
+- Requetes excessives: Bien réinitialiser chaque champ texte afin d'éviter les doubles envois, limiter certaines requetes 
+
+risques sur le serveur
+- Connection non-autorisée: securisation ssh, cle avec passphrase, reduire les ports ouverts
+
+Risques sur le site
+- Acces non-autorisé aux fonctionnalités administrateur: securiser les routes avec JWT
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
@@ -48,9 +77,13 @@ modifications du contenu de la db
 
 ### Contraintes légales
 
+Nous devons pouvoir effacer le contenu d'un client a tout moment.
+
 [Présentation des contraintes légales s'appliquant à votre application]
 
 ### Mise en oeuvre de ces contraintes
+
+Assurer aucunes dépendance de données sur l'existence d'un client.
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 

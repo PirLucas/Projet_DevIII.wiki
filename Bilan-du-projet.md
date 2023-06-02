@@ -2,13 +2,21 @@
 
 _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
 
+Nous considérons le projet comme abouti. Cependant il faut prendre en compte que l'effectif de notre équipe est passé de 4 à 3 en cours de route, par conséquent nous avons dû faire l'impasse sur une série de fonctionnalités. Ces fonctionnalités ont été choisies de telle manière à ce que cela n'entache pas l'objectif principal du site.
+
 # Points forts du projet
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
+Le déploiement avec un reverse proxy https. Le concept de reverse proxy ayant beacoup été évoqué en cours d'admin, mais jamais appliqué, il nous semble que c'est quelque chose d'intéressant à valoriser.
+
+
 ## Global 
 
-## Etudiant 1
+## Etudiant 1 LUCAS PIRONET
+
+Une trop grande partie du projet était consacrée à des tâches "administratives", les recherches pour les technologies frontend, backend, API, toutes argumentées, sourcées, puis les US. Je suis conscient que les US sont sans doutes importantes dans le monde professionnel, cependant il me manquait un exemple concret, un vrai projet dont nous pouvions voir le backlog et qui nous prouve que "voila un projet fait avec le l'agile et voila pourquoi c'est mieux d'utiliser l'agile", car jusqu'à maintenant la rédaction d'US donne d'avantage la sensation de perdre son temps alors qu'on pourrait avancer dans le code.
+Une fois passé au code, le projet retrouva tout son intérêt, bien que l'apprentissage de technologies en autonome ne soit pas mon fort.
 
 ## Etudiant 2
 

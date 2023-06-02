@@ -17,8 +17,6 @@ Le déploiement avec un reverse proxy https. Le concept de reverse proxy ayant b
 
 ## Etudiant 1 LUCAS PIRONET
 
-Une trop grande partie du projet était consacrée à des tâches "administratives", les recherches pour les technologies frontend, backend, API, toutes argumentées, sourcées, puis les US. Je suis conscient que les US sont sans doutes importantes dans le monde professionnel, cependant il me manquait un exemple concret, un vrai projet dont nous pouvions voir le backlog et qui nous prouve que "voila un projet fait avec le l'agile et voila pourquoi c'est mieux d'utiliser l'agile", car jusqu'à maintenant la rédaction d'US donne d'avantage la sensation de perdre son temps alors qu'on pourrait avancer dans le code.
-Une fois passé au code, le projet retrouva tout son intérêt, bien que l'apprentissage de technologies en autonome ne soit pas mon fort.
 
 ## Etudiant 2
 

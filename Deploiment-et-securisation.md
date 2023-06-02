@@ -7,8 +7,12 @@ Par soucis de facilité d'implémentation, la machine virtuelle utilisée dans l
 
 ## Technique de déploiement
 
-Le serveur frontend sera déployé grace à un serveur nginx, le backend et la db tournent directement sur la machine.
-Le frontent tourne sur le port 3001 de la machine, le backend tourne sur le port 3000
+Afin de faciliter l'implémentation du https, nous utilisons un serveur nginx comme reverse-proxy. Celui-ci communique en https avec le client, mais il communique avec le backend et le fronted en interne en http, de cette manière, il n'est pas nécessaire de modifier le back et le front, tout les echanges passent par le reverse-proxy.
+
+Quand le client communique sur le port 443 de la VM, le serveur nginx envoie la requete au frontend.
+Quand le client communique sur le port 3030 de la VM, le serveur nginx envoie la requete au backend.
+
+En interne, le backend tourne sur le port 3000 et le frontend sur le port 3001.
 
 # Sécurisation 
 ## Analyse de la sécurité

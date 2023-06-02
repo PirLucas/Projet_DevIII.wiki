@@ -8,10 +8,12 @@ Nous considérons le projet comme abouti. Cependant il faut prendre en compte qu
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
-Le déploiement avec un reverse proxy https. Le concept de reverse proxy ayant beacoup été évoqué en cours d'admin, mais jamais appliqué, il nous semble que c'est quelque chose d'intéressant à valoriser.
 
 
 ## Global 
+
+Le déploiement avec un reverse proxy https. Le concept de reverse proxy ayant beacoup été évoqué en cours d'admin, mais jamais appliqué, il nous semble que c'est quelque chose d'intéressant à valoriser.
+
 
 ## Etudiant 1 LUCAS PIRONET
 

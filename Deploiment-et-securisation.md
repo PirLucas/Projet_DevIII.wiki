@@ -19,21 +19,15 @@ En interne, le backend tourne sur le port 3000 et le frontend sur le port 3001.
 
 ### Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
+
 - Le code, 
 - la DB
-- et le serveur. ]
-
-L'accès aux fonctionnalités administrateur
+- le serveur
+- L'accès aux fonctionnalités administrateur
 
 ### Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
 
-Classez ces menaces en fonction du risque.]
 
 risques sur le code:
 
@@ -67,7 +61,6 @@ risques sur le serveur
 Risques sur le site
 - Acces non-autorisé aux fonctionnalités administrateur: securiser les routes avec JWT
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ### Suivi de la sécurisation
 
@@ -83,13 +76,11 @@ Risques sur le site
 
 Nous devons pouvoir effacer le contenu d'un client a tout moment.
 
-[Présentation des contraintes légales s'appliquant à votre application]
 
 ### Mise en oeuvre de ces contraintes
 
 Assurer aucunes dépendance de données sur l'existence d'un client.
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
 ## Bilan de la sécurisation
 

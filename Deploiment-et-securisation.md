@@ -86,6 +86,7 @@ Assurer aucunes dépendance de données sur l'existence d'un client.
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
 
+Nous sommes encore tous débutant dans la compréhension des risques de sécurités et des moyen de s'en défendre, il y a donc certainement beaucoup de faille dont nous ignorons l'existence.
 
 
 

@@ -21,6 +21,8 @@ Le déploiement avec un reverse proxy nginx https. Le concept de reverse proxy a
 
 ## Etudiant 2
 
+Le fait que le projet soit un projet réel qui va être utiliser par le client pour son affaire (ma mère et son futur cabinet de réflexologie plantaire) nous donne un aspect de ce que des clients réel peuvent demander et comment fonctionner avec eux, ce qui est un apprentissage plutôt intéressant dans notre domaine.
+
 ## Etudiant 3
 
 ## Etudiant 4

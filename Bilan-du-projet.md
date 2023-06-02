@@ -12,11 +12,12 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
-Le déploiement avec un reverse proxy https. Le concept de reverse proxy ayant beacoup été évoqué en cours d'admin, mais jamais appliqué, il nous semble que c'est quelque chose d'intéressant à valoriser.
+
 
 
 ## Etudiant 1 LUCAS PIRONET
 
+Le déploiement avec un reverse proxy nginx https. Le concept de reverse proxy ayant beaucoup été évoqué en cours d'admin, mais jamais appliqué, il nous semble que c'est quelque chose d'intéressant à valoriser.
 
 ## Etudiant 2
 

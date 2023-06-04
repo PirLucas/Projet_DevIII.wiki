@@ -52,9 +52,7 @@ Le fait que le projet soit un projet réel qui va être utiliser par le client p
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
-_[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
-
-Au total __ commits ont été effectués
+Au total __ taches techniques ont été implémentées sur un total de __ commits.
 
 # Bilan global de la réalisation
 

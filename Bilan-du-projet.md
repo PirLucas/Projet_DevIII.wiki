@@ -25,8 +25,6 @@ Le fait que le projet soit un projet réel qui va être utiliser par le client p
 
 ## Etudiant 3
 
-## Etudiant 4
-
 # Bilan de la Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]

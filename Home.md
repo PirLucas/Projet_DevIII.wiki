@@ -28,7 +28,7 @@ La cliente souhaite un site simple d'utilisation pour le plus grand nombre et so
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https:108.142.167.150)
 
 
 ## Liens vers les outils
@@ -36,5 +36,5 @@ La cliente souhaite un site simple d'utilisation pour le plus grand nombre et so
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://app.clockify.me/projects/63ff74488eb7f2170ff2a26c/edit#tasks)
 * [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
+* [Documentation de l'API](https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-4c73-91b6-43cedb961dee/api/34ec1284-b8c4-428c-b428-02913e6b0059?version=c7919c51-0e34-4137-9829-45b237df099c)
 * [Vidéo de présentation du projet final](https://url_to_fill)

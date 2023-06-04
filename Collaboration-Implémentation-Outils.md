@@ -18,8 +18,6 @@ Chacun a sa branche pour éviter des problèmes sur la main branche.
 
 ## Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
-
 On utilise Github project pour gérer nos US.
 
 ## Gestionnaire de temps
@@ -40,5 +38,4 @@ Postman, pour vérifier et voir nos endpoints.
 
 # Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
 Pas de réel méthode à cet effet mis en place.

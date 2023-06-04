@@ -19,7 +19,7 @@ les méthodes du framework react représentent la partie frontend de l'api, la g
 
 ### liste des endpoints
 
-https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-4c73-91b6-43cedb961dee/overview
+https://devweb-feetdreams.postman.co/workspace/New-Team-Workspace~588525f5-18bf-4c73-91b6-43cedb961dee/api/34ec1284-b8c4-428c-b428-02913e6b0059?version=c7919c51-0e34-4137-9829-45b237df099c
 
 
 anamneses

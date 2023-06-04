@@ -20,46 +20,43 @@ En interne, le backend tourne sur le port 3000 et le frontend sur le port 3001.
 ### Biens à protéger
 
 
-- Le code, 
-- la DB
-- le serveur
+- Le code
+- La DB
+- Le serveur
 - L'accès aux fonctionnalités administrateur
 
 ### Risques
 
+Risques sur le code:
 
-
-risques sur le code:
-
-- Acces à certaines variables
+- Accès à certaines variables
 - Modification du code en se connectant au serveur
 
-risques sur la DB:
-- modifications du contenu de la db
-- Requetes excessives
+Risques sur la DB:
+- Modifications du contenu de la DB
+- Requêtes excessives
 
-risques sur le serveur
+Risques sur le serveur
 - Connection non-autorisée 
 
 Risques sur le site
-- Acces non-autorisé aux fonctionnalités administrateur
+- Accès non-autorisé aux fonctionnalités administrateur
 
 ### Contre-mesures
 
+Risques sur le code:
 
-risques sur le code:
+- Accès à certaines variables : Assurer qu'aucune variable n'est accessible depuis la console
 
-- Acces à certaines variables : Assurer qu'aucune variable n'est accessible depuis la console
-
-risques sur la DB:
-- modifications du contenu de la db: Assurer qu'aucun acces non-autorisé à la db n'est possible, éviter les injections SQL
-- Requetes excessives: Bien réinitialiser chaque champ texte afin d'éviter les doubles envois, limiter certaines requetes 
+Risques sur la DB:
+- Modifications du contenu de la DB: Assurer qu'aucun accès non-autorisé à la DB n'est possible, éviter les injections SQL
+- Requêtes excessives: Bien réinitialiser chaque champ texte afin d'éviter les doubles envois, limiter certaines requêtes 
 
 risques sur le serveur
-- Connection non-autorisée: securisation ssh, cle avec passphrase, reduire les ports ouverts
+- Connection non-autorisée: sécurisation ssh, clé avec passphrase, réduire les ports ouverts
 
 Risques sur le site
-- Acces non-autorisé aux fonctionnalités administrateur: securiser les routes avec JWT
+- Accès non-autorisé aux fonctionnalités administrateur: sécuriser les routes avec JWT
 
 
 ### Suivi de la sécurisation
@@ -76,63 +73,10 @@ Risques sur le site
 
 Nous devons pouvoir effacer le contenu d'un client a tout moment.
 
-
-### Mise en oeuvre de ces contraintes
+### Mise en œuvre de ces contraintes
 
 Assurer aucunes dépendance de données sur l'existence d'un client.
 
-
 ## Bilan de la sécurisation
 
-
-Nous sommes encore tous débutant dans la compréhension des risques de sécurités et des moyen de s'en défendre, il y a donc certainement beaucoup de faille dont nous ignorons l'existence.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Nous sommes encore tous débutant dans la compréhension des risques de sécurités et des moyens de s'en défendre, il y a donc certainement beaucoup de faille dont nous ignorons l'existence.

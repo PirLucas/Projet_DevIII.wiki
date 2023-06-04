@@ -40,15 +40,15 @@ Le fait que le projet soit un projet réel qui va être utiliser par le client p
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
-|---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
-| ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 | 
+|---------------|------------|------------|----------- |
+| Apprentissage |      25h   | 35 h       | 31 h       |
+| Rédaction US  |      15h   | 10 h       | 12 h       |
+| Implem US     |      50h   | 20 h       | 36.3 h     |
+| Tâche techn.  |      3h    | 30 h       | 20 h       |
+| Wiki          |      10h   | 5h         | 6 h        |
+| ...           |      ...   | ...        | ...        |
+| **Total**     |   **125h** |**130h**    | 111.3 h    |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 

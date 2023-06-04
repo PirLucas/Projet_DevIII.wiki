@@ -40,19 +40,21 @@ Le fait que le projet soit un projet réel qui va être utiliser par le client p
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 | 
+| Type de tâche | Lucas Pironet | Etudiant 2 | Etudiant 3 | 
 |---------------|------------|------------|----------- |
-| Apprentissage |      25h   | 35 h       | 31 h       |
-| Rédaction US  |      15h   | 10 h       | 12 h       |
+| Apprentissage |      23h   | 35 h       | 31 h       |
+| Rédaction US  |      10h   | 10 h       | 12 h       |
 | Implem US     |      50h   | 20 h       | 36.3 h     |
-| Tâche techn.  |      3h    | 30 h       | 20 h       |
-| Wiki          |      10h   | 5h         | 6 h        |
-| ...           |      ...   | ...        | ...        |
-| **Total**     |   **125h** |**130h**    | 111.3 h    |
+| Tâche techn.  |      --    | 30 h       | 20 h       |
+| Wiki          |      20h   | 5h         | 6 h        |
+| Autres           |      17h   | ...        | ...        |
+| **Total**     |   **110h** |**130h**    | 111.3 h    |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
 _[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
+
+Au total __ commits ont été effectués
 
 # Bilan global de la réalisation
 

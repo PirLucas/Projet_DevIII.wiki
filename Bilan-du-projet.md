@@ -56,11 +56,39 @@ Au total __ taches techniques ont été implémentées sur un total de __ commit
 
 ## Historique des fonctionnalités
 
-_[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
+1e étape: mise en place du backend (création d'une page de test démontrant la connexion avec la DB)
+
+2e étape: mise en place frontend (création d'une page de test, indépendant du backend, permettant de s'approprier react)
+
+3e étape: création des endpoints niveau backend
+
+4e étape: mise en place de l'API (premiers liens entre frontend et backend)
+
+5e étape: finalisation d'un premier MVP
+
+6e étape: peaufinage de la première apparence du site et en parallèle mise au point d'une structure facile a exploiter pour l'API
+
+7e étape: Réalisation des US perso
+* Prise de rendez-vous
+* Calendrier
+* Témoignages
+
+8e étape: Réalisation des US restantes
+* Accès administrateur
+* Page d'information
+* Onglet anamnèses
+
+9e étape: mise en place de la sécurité (token JWT)
+
+10e étape: déploiement et https
+
 
 ## Historique de conception
 
 _[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
+
+Une majeure évolution conceptuelle du projet est le relatif abandon de bootstrap. Suite a de nombreux conflits causé par le format automatique donné par bootstrap studio, son utilisation avec réact nous a posé trop de soucis pour un gain éventuel trop faible. La structure du html/css fut donc revue.
+(peut-être plus d'explication par Antoine?)
 
 ## Bugs résiduels / dette technique
 

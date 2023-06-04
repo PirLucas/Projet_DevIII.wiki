@@ -29,7 +29,7 @@ simple test de render
 
 ## Tests d'intégration : Bilan 
 
-Un test d'intégration a été réaliser avec postman:
+Un test d'intégration a été réalisé avec postman
 
 
 
@@ -40,7 +40,7 @@ Un test d'intégration a été réaliser avec postman:
 
 ## Bilan général des tests
 
-Il est indéniable que la validation du projet est faible, un minimum de tests a été réalisé afin d'expérimenter chaque type de tests et de satisfaire les consignes. Nous nous sommes concentrer sur la réalisation des fonctionnalités absolument nécessaire à la validation du site.
+Il est indéniable que la validation du projet est faible, un minimum de tests a été réalisé afin d'expérimenter chaque type de tests et de satisfaire les consignes. Nous nous sommes concentré sur la réalisation des fonctionnalités absolument nécessaire à la validation du site.
 
 # Tests individuels
 
@@ -53,14 +53,17 @@ Unit
 Ce sont des tests assez direct, vérifiant le bon affichage du component.
 
 Un test vérifie qu'il est bien possible d'écrire dans le champ texte
-Un test vérifie que les témoingages apparaissent bien en se basant sur la base de donnée
+Un test vérifie que les témoignages apparaissent bien en se basant sur la base de donnée
 
-integration
+Intégration
 
-Celui-ci teste les enpoints "POST temoignage" et "GET temoignage"
+Celui-ci teste les endpoints "POST temoignage" et "GET temoignage"
 Il envoie un témoignage et vérifie si celui-ci est bien arrivé dans la base de donnée.
 
-_[Lien vers le code de test produit par l'étudiant]_
+![image](https://github.com/PirLucas/Projet_DevIII/assets/93054207/d7d4dd59-a9b1-42b8-a302-b35375fd31e9)
+
+![image](https://github.com/PirLucas/Projet_DevIII/assets/93054207/b7f9a506-7fc7-43ac-8584-7819b2c25ca4)
+
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 

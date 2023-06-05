@@ -73,5 +73,13 @@ Le module jest avec un fichier test qui fait quelques vérifications comme le re
 ![image](https://github.com/PirLucas/Projet_DevIII/assets/92795126/0e77305e-bfea-4e3f-be91-9a7f1e094b98)
 
 
+Intégration
+
+Test d'intégration pour tester qu'on reçoit correctement les requêtes GET
+
+![image](https://github.com/PirLucas/Projet_DevIII/assets/92795126/702999cb-5e9b-42d7-b052-758fb5049e4e)
+
+
+
 
 

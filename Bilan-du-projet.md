@@ -111,6 +111,10 @@ _[Description des éventuels "éléments défecteux" identifiés, à corriger da
 
 - Si on essaye d'ajouter un rendez-vous depuis la page 'Calendrier', si la date de fin n'est pas modifié (par défaut date de fin = date de debut) on pourra pas ajouter le rendez-vous. Il n'y a pas de message d'érreur ou un mécanisme pour empêcher l'utilisateur d'envoyer la requête pour créer le rendez-vous incomplet. On voit le message en console
 
+- Dans la page 'Calendrier' lorsqu'on essaye d'ajouter un évenement on sait créer un evénement que pour les clients qui sont déjà dans la base de données. Il y a pas un mécanisme pour ajouter un nouveau client.
+
+- Enconre dans la page 'Calendrier' il y a un champ 'client id' où il faut introduire l'identifiant du client, si on tape la touche de retour et qu'il n'y a plus des chiffres dans le champ, ça affiche 'NaN', il faut clique dessus et taper un numéro pour modifier ce champ là.
+
 
 
 # Bilans individuels

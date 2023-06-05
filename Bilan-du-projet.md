@@ -2,55 +2,68 @@
 
 _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
 
-Nous considérons le projet comme abouti. Cependant il faut prendre en compte que l'effectif de notre équipe est passé de 4 à 3 en cours de route, par conséquent nous avons dû faire l'impasse sur une série de fonctionnalités. Ces fonctionnalités ont été choisies de telle manière à ce que cela n'entache pas l'objectif principal du site.
+Nous considérons le projet comme suffisent. Cependant il faut prendre en compte que l'effectif de notre équipe est passé de 4 à 3 en cours de route, par conséquent nous avons dû faire l'impasse sur une série de fonctionnalités. Ces fonctionnalités ont été choisies de telle manière à ce que cela n'entache pas l'objectif principal du site. Des fonctionnalités intéressantes et non implémentées pour cette présentation serraient par exemple : 
+
+- L'onglet vidéo.
+- Un calendrier dans la page rendez-vous pour voir les disponibilités directement.
+- Le rating en "pied" avec les témoignages.
+- L'envoi de mail de confirmations pour les clients et les mails de notification pour la gestionnaire.
 
 # Points forts du projet
 
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
-
-
-
 ## Global 
 
-
-
-
-## Etudiant 1 LUCAS PIRONET
+## Etudiant 1 - LUCAS PIRONET
 
 Le déploiement avec un reverse proxy nginx https. Le concept de reverse proxy ayant beaucoup été évoqué en cours d'admin, mais jamais appliqué, il nous semble que c'est quelque chose d'intéressant à valoriser.
 
-## Etudiant 2
+## Etudiant 2 - ANTOINE MOENS PENNEWAERT 
 
-Le fait que le projet soit un projet réel qui va être utiliser par le client pour son affaire (ma mère et son futur cabinet de réflexologie plantaire) nous donne un aspect de ce que des clients réel peuvent demander et comment fonctionner avec eux, ce qui est un apprentissage plutôt intéressant dans notre domaine.
+Le fait que le projet soit un projet réel qui va être utiliser par le client pour son affaire (ma mère et son futur cabinet de réflexologie plantaire) nous donne un aspect de ce que des clients réel peuvent demander et comment fonctionner avec eux, ce qui est un apprentissage plutôt intéressant dans notre domaine. Et même si je ne porte vraiment pas le développement web dans mon coeur, les connaissances apprises sur le fonctionnent du web est essentiel pour le reste de notre parcours en temps qu'IT.
 
-## Etudiant 3
+## Etudiant 3 - CARLOS IGLESIAS
 
 # Bilan de la Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 ## Bilan de l'organisation du groupe
+On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus gros du travail ensemble, et avons fait quelques réunion en dehors de ces heures sans horaires fixé.
+
+- Nous avons donc pu remarqué que cette manière de travailler n'était pas la meilleurs. On se reposait trop sur cette séance du jeudi et n'avions pas prévu assez de réunions en dehors, ce qui à créer des réunion "d'urgence" pour être dans les deadlines. 
+
+- On a tout de même séparer notre backlog pour que chacun ai un nombre de fonctionnalités à implémenter, mais cela dépendait de la compétence de travailler individuellement de chacun, qui n'était pas équivalente chez tous le mondes.
+
+- L'organisation à été un peut chamboulé par d'un des collaborateurs en plein milieu du parcours.
+
+- Le moyen de communication principale (discord) n'étais pas utilisé au mieux.
+
 
 ## Bilan de l'utilisation de Git
 
+- On avait prévu d'utiliser Github project pour gérer nos US, mais finalement on a su fonctionner en les gérant directement dans le wiki.
+
+- On a le bien utilisé la séparation en branche pour que chacun n'empiète pas sur l'autre, mais l'avons un peut trop utiliser et nous sommes retrouver en difficulté lors du merging entre les différentes branches. Ca nous a bien appris à comment utilisé l'outils.
+
 ## Bilan de l'utilisation du gestionnaire de tâches
+
+- Gestionnaire de temps : Clockify ==> Nous l'avons utiliser à bonne escient en séparant bien sur quelle tâche nous étions en train de travailler, même si le reflex d'enrigister son temps n'était pas toujours présent car c'est la première fois que l'on utilisait un outils du genre.
 
 # Temps consacré au projet 
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Lucas Pironet | Etudiant 2 | Etudiant 3 | 
+| Type de tâche | Lucas Pironet | Antoine Moens Pennewaert | Carlos Iglesias | 
 |---------------|------------|------------|----------- |
-| Apprentissage |      23h   | 35 h       | 31 h       |
-| Rédaction US  |      10h   | 10 h       | 12 h       |
-| Implem US     |      50h   | 20 h       | 36.3 h     |
-| Tâche techn.  |      --    | 30 h       | 20 h       |
-| Wiki          |      20h   | 5h         | 6 h        |
-| Autres           |      17h   | ...        | ...        |
-| **Total**     |   **110h** |**130h**    | 111.3 h    |
+| Apprentissage |      23h   | 8 h       | 31 h       |
+| Rédaction US  |      10h   | 4 h       | 12 h       |
+| Implem US     |      50h   | 17 h       | 36.3 h     |
+| Tâche techn.  |      --    | -- h       | 20 h       |
+| Wiki          |      20h   | 7h         | 6 h        |
+| Autres           |      17h   | 17h        | ...        |
+| **Total**     |   **110h** |**53h**    | 111.3 h    |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
-
-Au total __ taches techniques ont été implémentées sur un total de __ commits.
+- Antoine ==> J'aurais du consacrée plus d'heures au projet, j'ai pu faire mes tâches mais pas dans leurs entièreté. Je compte trop sur les réunions d'équipes pour travailler car je préfère qu'on comprenne tous ce qu'ont fait chacun en live pour ne pas être perdu sur un aspect. Mais je dois changer cette vision du travail en équipes car ça n'a pas été bénéfique dans ce cas.
 
 # Bilan global de la réalisation
 
@@ -85,16 +98,18 @@ Au total __ taches techniques ont été implémentées sur un total de __ commit
 
 ## Historique de conception
 
-_[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
-
 Une majeure évolution conceptuelle du projet est le relatif abandon de bootstrap. Suite a de nombreux conflits causé par le format automatique donné par bootstrap studio, son utilisation avec réact nous a posé trop de soucis pour un gain éventuel trop faible. La structure du html/css fut donc revue.
-(peut-être plus d'explication par Antoine?)
+On pu se rendre compte que vouloir utilisé des outils externe pour se facilité la tâche n'est pas toujours une bonne idée et demande de réfléchir à son impact sur le projet pour prévoir la suite du développement, du projet.
 
 ## Bugs résiduels / dette technique
 
 Toutes les erreurs ne sont pas bien traitées, ce qui fait que dans certaines situations, une mauvaise requête peut faire crasher le backend/frontend.
 
 _[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+
+- Se déconnecter du panel admin (problème de sécurité). Le token à tout de même un temps d'expiration de 10 min.
+
+
 
 
 # Bilans individuels

@@ -12,9 +12,6 @@ Un test end-to-end est prévu.
 
 2 Tests unitaires on étés réalisés pour l'US #15.
 
-66% coverage
-
-simple test de render
 
 
 [A indiquer : 

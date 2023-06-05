@@ -23,6 +23,8 @@ Le fait que le projet soit un projet réel qui va être utilisé par le client p
 
 ## Etudiant 3 - CARLOS IGLESIAS
 
+Le travail est un projet qui fait appel à différentes technologies pour être réalisé. L'apprentissage de "React" a été particulièrement intéressant et je le considère comme utile pour l'utiliser dans le futur lors de la conception de projets web. Cela a également été bénéfique pour mettre en pratique la conception de pages web (frontend). J'ai trouvé cette partie particulièrement divertissante, bien que je dois également souligner que cela est plus difficile qu'il n'y paraît à première vue.
+
 # Bilan de la Collaboration
 
 

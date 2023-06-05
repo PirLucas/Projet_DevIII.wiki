@@ -92,6 +92,8 @@ Une majeure évolution conceptuelle du projet est le relatif abandon de bootstra
 
 ## Bugs résiduels / dette technique
 
+Toutes les erreurs ne sont pas bien traitées, ce qui fait que dans certaines situations, une mauvaise requête peut faire crasher le backend/frontend.
+
 _[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
 
 

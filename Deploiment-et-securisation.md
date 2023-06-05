@@ -61,11 +61,11 @@ Risques sur le site
 
 ### Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+Aucune méthode de validation externe n'a été mis en place par manque de temps.
 
 ## Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Aucune méthode de validation externe n'a été utilisée par manque de temps.
 
 ## Cadre légal
 
@@ -79,4 +79,4 @@ Assurer aucunes dépendance de données sur l'existence d'un client.
 
 ## Bilan de la sécurisation
 
-Nous sommes encore tous débutant dans la compréhension des risques de sécurités et des moyens de s'en défendre, il y a donc certainement beaucoup de faille dont nous ignorons l'existence.
+Nous sommes encore tous débutant dans la compréhension des risques de sécurités et des moyens de s'en défendre, il y a donc certainement beaucoup de failles dont nous ignorons l'existence.

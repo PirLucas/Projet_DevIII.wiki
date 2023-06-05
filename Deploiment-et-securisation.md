@@ -49,8 +49,8 @@ Risques sur le code:
 - Accès à certaines variables : Assurer qu'aucune variable n'est accessible depuis la console
 
 Risques sur la DB:
-- Modifications du contenu de la DB: Assurer qu'aucun accès non-autorisé à la DB n'est possible, éviter les injections SQL
-- Requêtes excessives: Bien réinitialiser chaque champ texte afin d'éviter les doubles envois, limiter certaines requêtes 
+- Modifications du contenu de la DB: Assurer qu'aucun accès non-autorisé à la DB n'est possible, nous avons un mot de passe, mais il est plutot simple. Pour éviter les injections SQL, nous utilisons un format placeholder pour les requêtes qui reçoivent des éléments provenant du frontend. Ce format traîte tout en format string, donc impossible d'injecter une requête sql.
+- Requêtes excessives: Nous réinitialisons chaque champ texte afin d'éviter les doubles envois, nous limitons certaines requêtes et empêchant de cliquer plusieurs fois à la suite, ou d'envoyer un champ vide.
 
 risques sur le serveur
 - Connection non-autorisée: sécurisation ssh, clé avec passphrase, réduire les ports ouverts

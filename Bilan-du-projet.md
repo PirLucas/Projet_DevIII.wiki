@@ -109,6 +109,7 @@ _[Description des éventuels "éléments défecteux" identifiés, à corriger da
 
 - Se déconnecter du panel admin (problème de sécurité). Le token à tout de même un temps d'expiration de 10 min.
 
+- Si on essaye d'ajouter un rendez-vous depuis la page 'Calendrier', si la date de fin n'est pas modifié (par défaut date de fin = date de debut) on pourra pas ajouter le rendez-vous. Il n'y a pas de message d'érreur ou un mécanisme pour empêcher l'utilisateur d'envoyer la requête pour créer le rendez-vous incomplet. On voit le message en console
 
 
 

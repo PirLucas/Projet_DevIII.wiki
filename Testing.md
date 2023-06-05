@@ -66,7 +66,12 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 
 ## Etudiant 2
 
-## Etudiant 3
+## Etudiant 3 CARLOS IGLESIAS GARCIA
+Unit
+Le module jest avec un fichier test qui fait quelques vérifications comme le render des élements nécessaires
+
+![image](https://github.com/PirLucas/Projet_DevIII/assets/92795126/0e77305e-bfea-4e3f-be91-9a7f1e094b98)
+
 
 
 

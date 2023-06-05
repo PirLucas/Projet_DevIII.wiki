@@ -5,7 +5,6 @@ Chaque étudiant à effectué des tests unitaires sur son US perso. Ces tests so
 Un test d'integration pour tester un endpoint est réalisé avec Postman.
 Un test end-to-end est prévu.
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
 
 ## Tests unitaires : Bilan
@@ -13,16 +12,6 @@ Un test end-to-end est prévu.
 2 Tests unitaires on étés réalisés pour l'US #15.
 
 
-
-[A indiquer : 
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
 
 ## Tests d'intégration : Bilan 
 
@@ -33,7 +22,7 @@ Un test d'intégration a été réalisé avec postman
 
 ## Tests end-to-end : Bilan 
 
-[Idem] 
+
 
 ## Bilan général des tests
 
@@ -43,7 +32,7 @@ Il est indéniable que la validation du projet est faible, un minimum de tests a
 
 ## Etudiant 1 LUCAS PIRONET
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+
 
 
 Unit

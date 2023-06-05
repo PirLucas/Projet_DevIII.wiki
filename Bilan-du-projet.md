@@ -2,7 +2,7 @@
 
 _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
 
-Nous considérons le projet comme suffisent. Cependant il faut prendre en compte que l'effectif de notre équipe est passé de 4 à 3 en cours de route, par conséquent nous avons dû faire l'impasse sur une série de fonctionnalités. Ces fonctionnalités ont été choisies de telle manière à ce que cela n'entache pas l'objectif principal du site. Des fonctionnalités intéressantes et non implémentées pour cette présentation serraient par exemple : 
+Nous considérons le projet comme suffisant. Cependant il faut prendre en compte que l'effectif de notre équipe est passé de 4 à 3 en cours de route, par conséquent nous avons dû faire l'impasse sur une série de fonctionnalités. Ces fonctionnalités ont été choisies de telle manière à ce que cela n'entache pas l'objectif principal du site. Des fonctionnalités intéressantes et non implémentées pour cette présentation serraient par exemple : 
 
 - L'onglet vidéo.
 - Un calendrier dans la page rendez-vous pour voir les disponibilités directement.
@@ -19,21 +19,21 @@ Le déploiement avec un reverse proxy nginx https. Le concept de reverse proxy a
 
 ## Etudiant 2 - ANTOINE MOENS PENNEWAERT 
 
-Le fait que le projet soit un projet réel qui va être utiliser par le client pour son affaire (ma mère et son futur cabinet de réflexologie plantaire) nous donne un aspect de ce que des clients réel peuvent demander et comment fonctionner avec eux, ce qui est un apprentissage plutôt intéressant dans notre domaine. Et même si je ne porte vraiment pas le développement web dans mon coeur, les connaissances apprises sur le fonctionnent du web est essentiel pour le reste de notre parcours en temps qu'IT.
+Le fait que le projet soit un projet réel qui va être utilisé par le client pour son affaire (ma mère et son futur cabinet de réflexologie plantaire) nous donne un aspect de ce que des clients réel peuvent demander et comment fonctionner avec eux, ce qui est un apprentissage plutôt intéressant dans notre domaine. Et même si je ne porte vraiment pas le développement web dans mon coeur, les connaissances apprises sur le fonctionnent du web est essentiel pour le reste de notre parcours en temps qu'IT.
 
 ## Etudiant 3 - CARLOS IGLESIAS
 
 # Bilan de la Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+
 ## Bilan de l'organisation du groupe
-On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus gros du travail ensemble, et avons fait quelques réunion en dehors de ces heures sans horaires fixé.
+On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus gros du travail ensemble, et avons fait quelques réunions en dehors de ces heures sans horaire fixé.
 
-- Nous avons donc pu remarqué que cette manière de travailler n'était pas la meilleurs. On se reposait trop sur cette séance du jeudi et n'avions pas prévu assez de réunions en dehors, ce qui à créer des réunion "d'urgence" pour être dans les deadlines. 
+- Nous avons donc pu remarquer que cette manière de travailler n'était pas la meilleure. On se reposait trop sur cette séance du jeudi et n'avions pas prévu assez de réunions en dehors, ce qui à créé des réunions "d'urgence" pour être dans les deadlines. 
 
-- On a tout de même séparer notre backlog pour que chacun ai un nombre de fonctionnalités à implémenter, mais cela dépendait de la compétence de travailler individuellement de chacun, qui n'était pas équivalente chez tous le mondes.
+- On a tout de même séparé notre backlog pour que chacun ai un nombre de fonctionnalités à implémenter, mais cela dépendait de la compétence de travailler individuellement de chacun, qui n'était pas équivalente chez tous le monde.
 
-- L'organisation à été un peut chamboulé par d'un des collaborateurs en plein milieu du parcours.
+- L'organisation à été un peut chamboulée par le départ d'un des collaborateurs en plein milieu du parcours.
 
 - Le moyen de communication principale (discord) n'étais pas utilisé au mieux.
 
@@ -42,15 +42,15 @@ On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus g
 
 - On avait prévu d'utiliser Github project pour gérer nos US, mais finalement on a su fonctionner en les gérant directement dans le wiki.
 
-- On a le bien utilisé la séparation en branche pour que chacun n'empiète pas sur l'autre, mais l'avons un peut trop utiliser et nous sommes retrouver en difficulté lors du merging entre les différentes branches. Ca nous a bien appris à comment utilisé l'outils.
+- On a bien utilisé la séparation en branche pour que chacun n'empiète pas sur l'autre, mais l'avons un peut trop utilisé et nous sommes retrouvés en difficulté lors du merging entre les différentes branches. Tour ça nous a bien appris comment utiliser l'outils.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-- Gestionnaire de temps : Clockify ==> Nous l'avons utiliser à bonne escient en séparant bien sur quelle tâche nous étions en train de travailler, même si le reflex d'enrigister son temps n'était pas toujours présent car c'est la première fois que l'on utilisait un outils du genre.
+- Gestionnaire de temps : Clockify ==> Nous l'avons utilisé à bon escient en séparant bien sûr quelle tâches nous étions en train de travailler, même si le reflex d'enregistrer son temps n'était pas toujours présent car c'est la première fois que l'on utilisait un outils du genre.
 
 # Temps consacré au projet 
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
+
 
 | Type de tâche | Lucas Pironet | Antoine Moens Pennewaert | Carlos Iglesias | 
 |---------------|------------|------------|----------- |
@@ -99,21 +99,23 @@ _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il
 ## Historique de conception
 
 Une majeure évolution conceptuelle du projet est le relatif abandon de bootstrap. Suite a de nombreux conflits causé par le format automatique donné par bootstrap studio, son utilisation avec réact nous a posé trop de soucis pour un gain éventuel trop faible. La structure du html/css fut donc revue.
-On pu se rendre compte que vouloir utilisé des outils externe pour se facilité la tâche n'est pas toujours une bonne idée et demande de réfléchir à son impact sur le projet pour prévoir la suite du développement, du projet.
+On pu se rendre compte que vouloir utilisé des outils externe pour se faciliter la tâche n'est pas toujours une bonne idée et demande de réfléchir à son impact sur le projet pour prévoir la suite du développement, du projet.
 
 ## Bugs résiduels / dette technique
 
-Toutes les erreurs ne sont pas bien traitées, ce qui fait que dans certaines situations, une mauvaise requête peut faire crasher le backend/frontend.
 
-_[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
 
-- Se déconnecter du panel admin (problème de sécurité). Le token à tout de même un temps d'expiration de 10 min.
 
-- Si on essaye d'ajouter un rendez-vous depuis la page 'Calendrier', si la date de fin n'est pas modifié (par défaut date de fin = date de debut) on pourra pas ajouter le rendez-vous. Il n'y a pas de message d'érreur ou un mécanisme pour empêcher l'utilisateur d'envoyer la requête pour créer le rendez-vous incomplet. On voit le message en console
 
-- Dans la page 'Calendrier' lorsqu'on essaye d'ajouter un évenement on sait créer un evénement que pour les clients qui sont déjà dans la base de données. Il y a pas un mécanisme pour ajouter un nouveau client.
+- Toutes les erreurs ne sont pas bien traitées, ce qui fait que dans certaines situations, une mauvaise requête peut faire crasher le backend/frontend.
 
-- Enconre dans la page 'Calendrier' il y a un champ 'client id' où il faut introduire l'identifiant du client, si on tape la touche de retour et qu'il n'y a plus des chiffres dans le champ, ça affiche 'NaN', il faut clique dessus et taper un numéro pour modifier ce champ là.
+- Se déconnecter du panel admin (problème de sécurité). Le token a tout de même un temps d'expiration de 10 min.
+
+- Si on essaye d'ajouter un rendez-vous depuis la page 'Calendrier', si la date de fin n'est pas modifiée (par défaut date de fin = date de début) on pourra pas ajouter le rendez-vous. Il n'y a pas de message d'erreur ou un mécanisme pour empêcher l'utilisateur d'envoyer la requête pour créer le rendez-vous incomplet. On voit le message en console
+
+- Dans la page 'Calendrier' lorsqu'on essaye d'ajouter un évènement on sait créer un événement que pour les clients qui sont déjà dans la base de données. Il y a pas un mécanisme pour ajouter un nouveau client.
+
+- Encore dans la page 'Calendrier' il y a un champ 'client id' où il faut introduire l'identifiant du client, si on tape la touche de retour et qu'il n'y a plus des chiffres dans le champ, ça affiche 'NaN', il faut clique dessus et taper un numéro pour modifier ce champ là.
 
 
 

@@ -66,7 +66,6 @@ On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus g
 | Autres           |      17h   | 17h        | ...        |
 | **Total**     |   **110h** |**53h**    | 111.3 h    |
 
-_[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 - Antoine ==> J'aurais du consacrée plus d'heures au projet, j'ai pu faire mes tâches mais pas dans leurs entièreté. Je compte trop sur les réunions d'équipes pour travailler car je préfère qu'on comprenne tous ce qu'ont fait chacun en live pour ne pas être perdu sur un aspect. Mais je dois changer cette vision du travail en équipes car ça n'a pas été bénéfique dans ce cas.
 
 # Bilan global de la réalisation
@@ -121,8 +120,3 @@ On pu se rendre compte que vouloir utilisé des outils externe pour se faciliter
 
 - Encore dans la page 'Calendrier' il y a un champ 'client id' où il faut introduire l'identifiant du client, si on tape la touche de retour et qu'il n'y a plus des chiffres dans le champ, ça affiche 'NaN', il faut clique dessus et taper un numéro pour modifier ce champ là.
 
-
-
-# Bilans individuels
-
-_[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_

@@ -9,7 +9,10 @@ Un test end-to-end est prévu.
 
 ## Tests unitaires : Bilan
 
-2 Tests unitaires on étés réalisés pour l'US #15.
+2 Tests unitaires ont étés réalisés pour l'US #15.
+Résultant sur un code coverage du 66% sur deux fichiers
+
+5 Tests unitaires ont étés réalises pour le calendrier 
 
 
 

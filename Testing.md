@@ -18,7 +18,7 @@ Résultant sur un code coverage du 66% sur deux fichiers
 
 ## Tests d'intégration : Bilan 
 
-Un test d'intégration a été réalisé avec postman
+Deux tests d'intégration ont étés réalisés avec postman
 
 
 

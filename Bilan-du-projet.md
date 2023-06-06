@@ -1,6 +1,6 @@
 # Bilan de la web app réalisée
 
-_[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
+
 
 Nous considérons le projet comme suffisant. Cependant il faut prendre en compte que l'effectif de notre équipe est passé de 4 à 3 en cours de route, par conséquent nous avons dû faire l'impasse sur une série de fonctionnalités. Ces fonctionnalités ont été choisies de telle manière à ce que cela n'entache pas l'objectif principal du site. Des fonctionnalités intéressantes et non implémentées pour cette présentation serraient par exemple : 
 
@@ -8,6 +8,8 @@ Nous considérons le projet comme suffisant. Cependant il faut prendre en compte
 - Un calendrier dans la page rendez-vous pour voir les disponibilités directement.
 - Le rating en "pied" avec les témoignages.
 - L'envoi de mail de confirmations pour les clients et les mails de notification pour la gestionnaire.
+
+Un dernier feedback avec la cliente à été effectué. La cliente est satisfaite avec le contenu actuel, mais elle a bien souligné le fait qu'a l'heure actuelle, le site est peu ergonomique pour elle, a l'avenir il nous faudra donc insister sur sa facilité d'utilisation. Le site à également un certain nombre de textes "placeholder" qui ne correspondent pas exactement à la réalité du métier.
 
 # Points forts du projet
 

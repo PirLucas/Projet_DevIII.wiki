@@ -64,7 +64,7 @@ On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus g
 | Tâche techn.  |      --    | -- h       |    --      |
 | Wiki          |      20h   | 7h         | 6 h        |
 | Autres           |      17h   | 17h        | ...        |
-| **Total**     |   **110h** |**53h**    | 111.3 h    |
+| **Total**     |   **110h** |**53h**    | **91.3 h**    |
 
 - Antoine ==> J'aurais du consacrée plus d'heures au projet, j'ai pu faire mes tâches mais pas dans leurs entièreté. Je compte trop sur les réunions d'équipes pour travailler car je préfère qu'on comprenne tous ce qu'ont fait chacun en live pour ne pas être perdu sur un aspect. Mais je dois changer cette vision du travail en équipes car ça n'a pas été bénéfique dans ce cas.
 

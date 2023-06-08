@@ -61,7 +61,7 @@ On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus g
 | Apprentissage |      23h   | 8 h       | 31 h       |
 | Rédaction US  |      10h   | 4 h       | 12 h       |
 | Implem US     |      50h   | 17 h       | 36.3 h     |
-| Tâche techn.  |      --    | -- h       | 20 h       |
+| Tâche techn.  |      --    | -- h       |    --      |
 | Wiki          |      20h   | 7h         | 6 h        |
 | Autres           |      17h   | 17h        | ...        |
 | **Total**     |   **110h** |**53h**    | 111.3 h    |

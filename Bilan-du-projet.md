@@ -58,9 +58,9 @@ On se retrouvait tous les jeudi pour la séance de coaching pour faire le plus g
 
 | Type de tâche | Lucas Pironet | Antoine Moens Pennewaert | Carlos Iglesias | 
 |---------------|------------|------------|----------- |
-| Apprentissage |      23h   | 8 h       | 31 h       |
+| Apprentissage |      23h   | 8 h       | 30 h       |
 | Rédaction US  |      10h   | 4 h       | 12 h       |
-| Implem US     |      50h   | 17 h       | 36.3 h     |
+| Implem US     |      50h   | 17 h       | 36.4 h     |
 | Tâche techn.  |      --    | -- h       |    --      |
 | Wiki          |      20h   | 7h         | 6 h        |
 | Autres           |      17h   | 17h        | ...        |
